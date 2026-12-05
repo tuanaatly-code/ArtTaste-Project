@@ -1,4 +1,4 @@
-﻿# ArtTaste â€” Final Release Checklist
+# ArtTaste â€” Final Release Checklist
 
 **Date:** 5 December 2026  
 **Release:** Final course-delivery version
@@ -54,7 +54,9 @@ The APK was not installed in this phase. The user will install and physically ve
 
 - Markdown: `docs/ARTTASTE_FINAL_PROJECT_REPORT.md`
 - PDF: `docs/ARTTASTE_FINAL_PROJECT_REPORT.pdf`
+- Word: `docs/ARTTASTE_FINAL_PROJECT_REPORT.docx`
 - PDF page count: **13 A4 pages**
+- Word page count: **12 A4 pages**
 - Product-focused structure, genuine feed screenshot, architecture and recommendation diagrams, theme comparison
 
 ## Icon and Navigation

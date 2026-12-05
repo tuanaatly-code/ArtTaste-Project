@@ -15,6 +15,7 @@ This repository is the final course-delivery version of the project. It is an ac
 - Final APK: `app/build/app/outputs/flutter-apk/app-debug.apk`
 - Final report: [ARTTASTE_FINAL_PROJECT_REPORT.md](docs/ARTTASTE_FINAL_PROJECT_REPORT.md)
 - PDF report: [ARTTASTE_FINAL_PROJECT_REPORT.pdf](docs/ARTTASTE_FINAL_PROJECT_REPORT.pdf)
+- Word report: [ARTTASTE_FINAL_PROJECT_REPORT.docx](docs/ARTTASTE_FINAL_PROJECT_REPORT.docx)
 - Release checklist: [FINAL_RELEASE_CHECKLIST.md](docs/FINAL_RELEASE_CHECKLIST.md)
 
 ## Features

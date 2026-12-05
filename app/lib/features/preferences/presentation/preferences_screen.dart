@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../app/theme.dart';
+import '../../../core/constants/art_taste_availability.dart';
 import '../../../core/constants/art_taste_vocabulary.dart';
 import '../../auth/application/auth_providers.dart';
 import '../../onboarding/domain/onboarding_step.dart';
@@ -259,6 +260,10 @@ class _PreferenceSection extends StatelessWidget {
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
     final step = OnboardingSteps.all.firstWhere((item) => item.category == category);
+    final options = ArtTasteAvailability.optionsFor(
+      category.name,
+      step.options,
+    );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -270,7 +275,7 @@ class _PreferenceSection extends StatelessWidget {
           spacing: 9,
           runSpacing: 9,
           children: [
-            for (final option in step.options)
+            for (final option in options)
               FilterChip(
                 label: Text(_label(option)),
                 selected: selected.contains(option),
@@ -285,6 +290,15 @@ class _PreferenceSection extends StatelessWidget {
               ),
           ],
         ),
+        if (ArtTasteAvailability.hasLimitedOptions(category.name, step.options))
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: Text(
+              'Limited selection: some options have fewer works while the '
+              'collection grows.',
+              style: textTheme.bodySmall?.copyWith(color: ArtTasteColors.muted),
+            ),
+          ),
       ],
     );
   }

@@ -10,6 +10,7 @@ import 'package:arttaste/features/profile/domain/profile_design.dart';
 import 'package:arttaste/features/profile/domain/user_profile.dart';
 import 'package:arttaste/features/profile/presentation/profile_design_screen.dart';
 import 'package:arttaste/features/profile/presentation/profile_screen.dart';
+import 'package:go_router/go_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -83,6 +84,126 @@ void main() {
       child: MaterialApp(theme: buildArtTasteTheme(), home: home),
     );
   }
+
+  Widget routedApp() {
+    final router = GoRouter(
+      initialLocation: '/profile',
+      routes: [
+        GoRoute(
+          path: '/profile',
+          builder: (context, state) => const _ProfileEntry(),
+        ),
+        GoRoute(
+          path: '/profile/design',
+          builder: (context, state) => const ProfileDesignScreen(),
+        ),
+      ],
+    );
+    return ProviderScope(
+      overrides: [
+        authStateProvider.overrideWith(
+          (ref) => Stream<AppUser?>.value(
+            const AppUser(uid: 'ada', email: 'ada@example.com'),
+          ),
+        ),
+        userProfileRepositoryProvider.overrideWithValue(profiles),
+        interactionRepositoryProvider.overrideWithValue(interactions),
+        artworkCatalogProvider.overrideWith(
+          (ref) => Stream<List<Artwork>>.value(catalog),
+        ),
+      ],
+      child: MaterialApp.router(
+        theme: buildArtTasteTheme(),
+        routerConfig: router,
+      ),
+    );
+  }
+
+  testWidgets('profile → design keeps a visible back control to profile', (
+    tester,
+  ) async {
+    profiles.currentProfile = profile();
+    await tester.pumpWidget(routedApp());
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Open design'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Profile Design'), findsOneWidget);
+    expect(find.byTooltip('Back to profile'), findsOneWidget);
+
+    await tester.tap(find.byTooltip('Back to profile'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Profile Design'), findsNothing);
+    expect(find.text('My ArtTaste'), findsWidgets);
+  });
+
+  testWidgets('system back leaves design editor and returns to profile', (
+    tester,
+  ) async {
+    profiles.currentProfile = profile();
+    await tester.pumpWidget(routedApp());
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Open design'));
+    await tester.pumpAndSettle();
+
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+
+    expect(find.text('Profile Design'), findsNothing);
+    expect(find.text('My ArtTaste'), findsWidgets);
+  });
+
+  testWidgets('Cancel returns to profile without saving a draft', (tester) async {
+    profiles.currentProfile = profile();
+    await tester.pumpWidget(routedApp());
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Open design'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Art Journal'));
+    await tester.scrollUntilVisible(
+      find.text('Cancel'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.ensureVisible(find.text('Cancel'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Cancel'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Profile Design'), findsNothing);
+    expect(profiles.lastDesign, isNull);
+  });
+
+  testWidgets('Save returns to profile and reopening still works', (tester) async {
+    profiles.currentProfile = profile();
+    await tester.pumpWidget(routedApp());
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Open design'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Art Journal'));
+    await tester.scrollUntilVisible(
+      find.text('Save profile design'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.ensureVisible(find.text('Save profile design'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Save profile design'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Profile Design'), findsNothing);
+    expect(profiles.lastDesign?.templateId, ProfileTemplates.artJournal);
+
+    await tester.tap(find.text('Open design'));
+    await tester.pumpAndSettle();
+    expect(find.text('Profile Design'), findsOneWidget);
+    expect(find.byTooltip('Back to profile'), findsOneWidget);
+  });
 
   testWidgets('selects a template and saves it to the profile', (tester) async {
     profiles.currentProfile = profile();
@@ -314,4 +435,21 @@ void main() {
       expect(states.last.value?.design.templateId, ProfileTemplates.artJournal);
     },
   );
+}
+
+class _ProfileEntry extends StatelessWidget {
+  const _ProfileEntry();
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('My ArtTaste')),
+      body: Center(
+        child: FilledButton(
+          onPressed: () => context.push('/profile/design'),
+          child: const Text('Open design'),
+        ),
+      ),
+    );
+  }
 }

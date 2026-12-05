@@ -105,6 +105,17 @@ service cloud.firestore {
         && preferences.periods.size() == 0;
     }
 
+    function validFeaturedArtworkIds(ids) {
+      return ids is list
+        && ids.size() <= 6
+        && (ids.size() == 0 || ids[0] is string)
+        && (ids.size() < 2 || ids[1] is string)
+        && (ids.size() < 3 || ids[2] is string)
+        && (ids.size() < 4 || ids[3] is string)
+        && (ids.size() < 5 || ids[4] is string)
+        && (ids.size() < 6 || ids[5] is string);
+    }
+
     // Optional profile presentation choices. Featured works are explicit and
     // owner-only; saved artworks are never copied into this field automatically.
     function validProfileDesign(design) {
@@ -123,7 +134,8 @@ service cloud.firestore {
         ]
         && design.accentId in ['warm', 'cool', 'pastel', 'dark', 'neutral']
         && design.featuredArtworkIds is list
-        && design.featuredArtworkIds.size() <= 6;
+        && design.featuredArtworkIds.size() <= 6
+        && validFeaturedArtworkIds(design.featuredArtworkIds);
     }
 
     // Users may read and update only their own profile, and only the

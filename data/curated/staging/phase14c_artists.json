@@ -1,0 +1,30 @@
+[
+  {
+    "artistId": "artist_marsden_hartley",
+    "name": "Marsden Hartley",
+    "artistType": "individual",
+    "sourceArtistId": "34853",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_yoruba_owo",
+    "name": "Yoruba (Owo region)",
+    "artistType": "collective",
+    "sourceArtistId": "38474",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_fang",
+    "name": "Fang",
+    "artistType": "collective",
+    "sourceArtistId": "44224",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_tlatilco",
+    "name": "Tlatilco",
+    "artistType": "collective",
+    "sourceArtistId": "37711",
+    "schemaVersion": 1
+  }
+]

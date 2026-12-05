@@ -22,6 +22,51 @@ void main() {
       image.httpHeaders?['User-Agent'],
       'ArtTaste/1.0 (art discovery app)',
     );
+    expect(image.httpHeaders?.containsKey('AIC-User-Agent'), isFalse);
+  });
+
+  testWidgets('AIC IIIF images send both required headers', (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: ArtworkImage(
+          imageUrl:
+              'https://www.artic.edu/iiif/2/example/full/843,/0/default.jpg',
+        ),
+      ),
+    );
+
+    final image = tester.widget<CachedNetworkImage>(
+      find.byType(CachedNetworkImage),
+    );
+    expect(image.httpHeaders?['User-Agent'], artworkImageUserAgent);
+    expect(image.httpHeaders?['AIC-User-Agent'], artworkAicUserAgent);
+  });
+
+  test('AIC headers are scoped to the exact AIC IIIF path', () {
+    expect(
+      artworkHeadersFor(
+        'https://www.artic.edu/iiif/2/example/full/843,/0/default.jpg',
+      ).containsKey('AIC-User-Agent'),
+      isTrue,
+    );
+    expect(
+      artworkHeadersFor(
+        'https://images.metmuseum.org/CRDImages/ep/original/example.jpg',
+      ).containsKey('AIC-User-Agent'),
+      isFalse,
+    );
+    expect(
+      artworkHeadersFor(
+        'https://upload.wikimedia.org/wikipedia/commons/example.jpg',
+      ).containsKey('AIC-User-Agent'),
+      isFalse,
+    );
+    expect(
+      artworkHeadersFor(
+        'https://www.artic.edu.evil.example/iiif/2/example/full/843,/0/default.jpg',
+      ).containsKey('AIC-User-Agent'),
+      isFalse,
+    );
   });
 
   testWidgets('bounded thumbnails pass a memory cache width', (tester) async {

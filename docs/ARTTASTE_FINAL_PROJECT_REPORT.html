@@ -1,0 +1,327 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ArtTaste Final Project Report</title><style>
+@page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; color:#2b2824; font-size:10.25pt; line-height:1.4; }
+h1 { font-family: Georgia, serif; font-size:30pt; margin:0 0 8pt; color:#241f1b; }
+h2 { font-family: Georgia, serif; font-size:16.5pt; color:#7a3f2d; margin:15pt 0 6pt; border-bottom:1px solid #d8c9b7; padding-bottom:4pt; }
+h2.page-start { page-break-before:always; }
+h3 { font-size:11.5pt; color:#3c342e; margin:13pt 0 4pt; }
+p { margin:0 0 7pt; text-align:justify; }
+.cover { height:245mm; display:flex; flex-direction:column; justify-content:center; text-align:center; page-break-after:always; background:#fbf7f0; padding:22mm 12mm; }
+.cover .eyebrow { letter-spacing:2.5pt; color:#b65f3f; font-size:9pt; font-weight:700; margin-bottom:18pt; }
+.cover h1 { font-size:44pt; margin-bottom:6pt; }
+.cover .subtitle { font-family:Georgia, serif; font-size:20pt; color:#6e5748; margin-bottom:24pt; }
+.cover p { text-align:center; font-size:11pt; color:#5b5149; }
+blockquote { border-left:3px solid #b65f3f; margin:8pt 0; padding:6pt 12pt; background:#fbf1ea; color:#5a463a; }
+table { width:100%; border-collapse:collapse; margin:8pt 0 12pt; font-size:9.3pt; page-break-inside:avoid; }
+th { background:#efe4d7; color:#302820; text-align:left; padding:5pt 6pt; border:1px solid #d8c9b7; }
+td { padding:4.5pt 6pt; border:1px solid #e2d6c8; vertical-align:top; }
+code { background:#f1e9df; padding:1px 3px; border-radius:2px; font-size:9.2pt; }
+ul { margin:3pt 0 8pt 18pt; padding:0; }
+li { margin:2pt 0; }
+figure { margin:8pt auto 9pt; width:78%; text-align:center; page-break-inside:avoid; }
+figure img { max-width:100%; max-height:88mm; object-fit:contain; border:1px solid #d8c9b7; }
+figcaption { font-size:8.8pt; color:#6a5a4c; margin-top:4pt; font-style:italic; }
+hr { border:0; border-top:1px solid #d8c9b7; margin:9pt 0; }
+a { color:#7a3f2d; text-decoration:none; }
+.numbered { margin-left:12pt; }
+</style></head><body><section class="cover"><div class="eyebrow">FINAL PROJECT REPORT</div><h1>ArtTaste</h1><p class="subtitle">Personalized Art Discovery Application</p>
+<h2 class="page-start">Personalized Art Discovery Application</h2>
+
+<p><strong>Final Project Report</strong></p>
+<p><strong>December 2026</strong></p>
+
+<hr/>
+
+<h2 class="page-start">1. Abstract</h2>
+
+<p>ArtTaste is a mobile art-discovery application designed to turn a short taste questionnaire into a personal route through museum collections. Instead of presenting a generic list of famous works, ArtTaste asks a new user which movements, media, colors, subjects, and historical periods they are drawn to, then uses those explicit choices to build a personalised Discover feed. Likes, dislikes, and saved works provide additional signals, while a visible explanation on each recommendation keeps the logic understandable.</p>
+
+<p>The product combines a Flutter client, Firebase Authentication and Cloud Firestore, a FastAPI recommendation service deployed on Render, and public-domain or openly licensed artwork metadata and images from The Metropolitan Museum of Art, the Cleveland Museum of Art, and the Art Institute of Chicago. The final catalog contains <strong>144 artworks by 49 artists</strong>, including <strong>62 paintings</strong>. The source is accompanied by 182 Flutter tests, 72 backend tests, 172 data tests, 51 Firestore rules tests, a clean Flutter analysis, and a production-configured Android APK.</p>
+
+<p>The project demonstrates that a transparent, metadata-driven recommender can support a polished cultural-discovery experience without pretending to be a machine-learning system. It also exposes the limits of open-access coverage: some movements and media remain sparse, and the product now hides or marks those areas rather than promising results that do not exist.</p>
+
+<hr/>
+
+<h2 class="page-start">2. Introduction and Project Motivation</h2>
+
+<p>Museum collections are enormous, but most digital visitors encounter the same small set of highlights. A user who is curious about a particular period, subject, or visual mood often lacks a way to translate that curiosity into a meaningful starting point. Generic popularity rankings cannot explain why a work appears, and search interfaces require prior knowledge of artist names or titles.</p>
+
+<p>ArtTaste approaches the problem from the opposite direction. It begins with a lightweight, visually guided conversation about taste, then uses the resulting preferences to narrow a curated catalog. The aim is not to replace curatorial expertise or to create a universal recommendation engine. The aim is to make the first five minutes of art discovery feel intentional, legible, and personal.</p>
+
+<p>The project has three goals:</p>
+
+<p class="numbered">1. Build a complete mobile product with authentication, onboarding, discovery, artwork detail, collections, and profile customization.</p>
+<p class="numbered">2. Use genuine, attributable artworks and a recommendation process that can be explained.</p>
+<p class="numbered">3. Be honest about catalog coverage, image rights, and the difference between a course demonstration and a consumer service.</p>
+
+<hr/>
+
+<h2 class="page-start">3. ArtTaste: Concept and Main Objectives</h2>
+
+<p>ArtTaste is a <strong>personalised art discovery space</strong>, not only an artwork recommender. Recommendation is the entry point; exploration is the reason to return.</p>
+
+<p>The experience is organized around three principles:</p>
+
+<ul><li><strong>Familiarity:</strong> show works connected to the user’s stated interests.</li>
+<li><strong>Exploration:</strong> introduce unfamiliar artists and works that still have a meaningful link to those interests.</li>
+<li><strong>Serendipity:</strong> offer a small number of works outside the user’s usual categories, without disguising them as preferences.</li>
+</ul>
+<p>The current product implements explicit preference–based recommendation, interaction signals, Hidden Gems, a sponsored demonstration placement, and a customizable personal profile. It does not yet implement social profiles, follower graphs, or a production advertising marketplace.</p>
+
+<hr/>
+
+<h2>4. Main Features and User Experience</h2>
+
+<table><thead><tr><th>Area</th><th>Current experience</th></tr></thead><tbody>
+<tr><td>Authentication</td><td>Email/password sign-up, sign-in, session restoration, sign-out</td></tr>
+<tr><td>Onboarding</td><td>Six steps: movements, artwork types, colors, themes, periods, exclusions</td></tr>
+<tr><td>Discover</td><td>Personalised For You feed, Hidden Gems, additional discovery sections</td></tr>
+<tr><td>Artwork detail</td><td>Title, artist, date, medium, source museum, credit, license, actions</td></tr>
+<tr><td>Interactions</td><td>Like, dislike, save/unsave, with owner-scoped persistence</td></tr>
+<tr><td>Profile</td><td>Identity summary, taste preferences, saved/liked counts, featured works</td></tr>
+<tr><td>Customization</td><td>Five templates and five accent palettes; theme-aware profile rendering</td></tr>
+<tr><td>Sponsored content</td><td>Clearly labelled demonstration placement, separated from organic ranking</td></tr>
+<tr><td>Error/loading states</td><td>Placeholders, retry states, image fallbacks, graceful empty states</td></tr>
+</tbody></table>
+
+<h3>Onboarding and preference selection</h3>
+
+<p>The onboarding flow is deliberately short. Each step presents a small set of visual options and allows multiple selections. The final step lets the user exclude artwork types they do not want to see. Preferences are stored independently from inferred interaction behaviour, so the user can understand and edit what the system believes they asked for.</p>
+
+<h3>A typical session</h3>
+
+<p class="numbered">1. The user creates an account and completes onboarding.</p>
+<p class="numbered">2. Discover loads a bounded, personalised set of works.</p>
+<p class="numbered">3. The user opens an artwork and can see why it was recommended.</p>
+<p class="numbered">4. A like, dislike, or save changes future recommendations.</p>
+<p class="numbered">5. My ArtTaste shows the user’s evolving identity, preferences, and featured works.</p>
+<p class="numbered">6. Profile Design lets the user turn the profile into a more personal visual space.</p>
+
+<figure><img src="arttaste-feed.png" alt="ArtTaste Discover feed"/><figcaption>ArtTaste Discover feed</figcaption></figure>
+
+<p><em>The Discover feed on the physical Android device. The screenshot is from the actual application and contains no account details.</em></p>
+
+<hr/>
+
+<h2 class="page-start">5. Personalised Art Discovery</h2>
+
+<h3>Preference model</h3>
+
+<p>The recommendation process uses five explicit categories:</p>
+
+<ul><li><strong>Movements:</strong> Impressionism, Post-Impressionism, Cubism, Expressionism, Abstract Art, Baroque, Renaissance, and others.</li>
+<li><strong>Artwork types:</strong> painting, photography, sculpture, drawing, printmaking, and digital art.</li>
+<li><strong>Colors:</strong> warm, cool, pastel, dark, and neutral.</li>
+<li><strong>Themes:</strong> nature, portrait, architecture, landscape, abstract, mythology, and everyday life.</li>
+<li><strong>Periods:</strong> Renaissance, Baroque, 19th century, modern, and contemporary.</li>
+</ul>
+<p>Only categories that the user selected are treated as positive signals. An empty category means “not selected,” not “the user dislikes this category.” Excluded artwork types are removed before scoring. This distinction prevents the app from over-interpreting a partial questionnaire.</p>
+
+<h3>Recommendation logic</h3>
+
+<p>The service is deterministic and rule-based. It does not use an external machine-learning model. Each candidate receives a weighted score from matching categories; an explicitly selected artwork type receives a priority boost so that a user who asks for paintings is not shown mostly prints. Explicit exclusions and disliked artworks are removed. Liked works contribute a small secondary similarity signal. A per-artist cap of two works preserves diversity in the returned set. A cold-start fallback provides a coherent feed when preferences or interactions are sparse.</p>
+
+<p>The system deliberately keeps recommendation explanations visible. A card can say that it matched a movement, a type, a theme, or a similarity signal; it does not present a black-box “because you’ll love it” claim.</p>
+
+<figure><img src="arttaste-recommendation-flow.svg" alt="Recommendation workflow"/><figcaption>Recommendation workflow</figcaption></figure>
+
+<p><em>Recommendation workflow: explicit preferences, exclusions, interactions, scoring, diversity, and fallback.</em></p>
+
+<h3>Known ranking nuance</h3>
+
+<p>Cubism has seven works in the final catalog, five of them paintings. A simulated <code>Cubism + Painting</code> profile returns four matching works because the per-artist cap excludes the third Marsden Hartley painting. This is a deliberate diversity constraint, not a missing catalog record. The project documents it instead of changing the scoring to make a coverage number look better.</p>
+
+<hr/>
+
+<h2 class="page-start">6. Artwork Catalog and Cultural Sources</h2>
+
+<p>The catalog is intentionally curated rather than scraped indiscriminately. Every record must have a source object, an artist relationship, a type, a movement or an explicit statement that none is assigned, a theme, a period where reliable, an image URL, a credit line, and a rights statement.</p>
+
+<table><thead><tr><th>Source</th><th>Contribution</th><th>Rights basis</th></tr></thead><tbody>
+<tr><td>The Metropolitan Museum of Art</td><td>Existing catalog plus 9 final painting additions</td><td>Open Access / CC0</td></tr>
+<tr><td>Cleveland Museum of Art</td><td>8 additions</td><td>CC0 Open Access</td></tr>
+<tr><td>Art Institute of Chicago</td><td>7 additions</td><td>Public-domain records; AIC IIIF images</td></tr>
+<tr><td>Wikimedia Commons / existing catalog</td><td>Existing public-domain works</td><td>Per-record public-domain metadata</td></tr>
+</tbody></table>
+
+<h3>Final catalog statistics</h3>
+
+<table><thead><tr><th>Metric</th><th>Final value</th></tr></thead><tbody>
+<tr><td>Artworks</td><td><strong>144</strong></td></tr>
+<tr><td>Artists</td><td><strong>49</strong></td></tr>
+<tr><td>Paintings</td><td><strong>62</strong></td></tr>
+<tr><td>New works added in the final expansion</td><td>24</td></tr>
+<tr><td>New artist records added</td><td>20</td></tr>
+</tbody></table>
+
+<h3>Coverage</h3>
+
+<table><thead><tr><th>Category</th><th>Total</th><th>Paintings</th></tr></thead><tbody>
+<tr><td>Impressionism</td><td>16</td><td>7</td></tr>
+<tr><td>Post-Impressionism</td><td>20</td><td>11</td></tr>
+<tr><td>Cubism</td><td>7</td><td>5</td></tr>
+<tr><td>Baroque</td><td>20</td><td>12</td></tr>
+<tr><td>Renaissance</td><td>15</td><td>9</td></tr>
+<tr><td>Abstract Art</td><td>1</td><td>1</td></tr>
+<tr><td>Expressionism</td><td>5</td><td>0</td></tr>
+<tr><td>Surrealism</td><td>0</td><td>0</td></tr>
+<tr><td>Contemporary Art</td><td>0</td><td>0</td></tr>
+<tr><td>Nature theme</td><td>31</td><td>6</td></tr>
+<tr><td>Portrait theme</td><td>56</td><td>31</td></tr>
+<tr><td>Abstract theme</td><td>6</td><td>2</td></tr>
+<tr><td>Mythology theme</td><td>10</td><td>5</td></tr>
+<tr><td>Everyday Life theme</td><td>9</td><td>5</td></tr>
+</tbody></table>
+
+<p>The coverage table is deliberately split between total works and paintings. A category with five sculptures does not satisfy a user who asked for paintings.</p>
+
+<h3>Catalog limitations</h3>
+
+<ul><li>Abstract Art has only one work.</li>
+<li>Surrealism, Contemporary Art, Digital Art, and the Contemporary period have no catalog coverage and are hidden from new selections.</li>
+<li>Expressionism has five works but no paintings.</li>
+<li>Mythology and Everyday Life now each have five paintings, but remain marked as limited in the onboarding copy because the overall catalog is still small.</li>
+</ul>
+<p>No artwork was relabelled by visual guesswork to fill a row. AIC image requests require both the normal User-Agent and <code>AIC-User-Agent</code>; that requirement is implemented only for AIC IIIF hosts.</p>
+
+<hr/>
+
+<h2 class="page-start">7. Visual Identity, Profiles, and Customization</h2>
+
+<p>ArtTaste uses an editorial, warm-paper visual language: serif display type, restrained accent color, generous whitespace, and museum-style captions. The supplied gallery illustration is now the launcher icon. It is preserved as a 1254 × 1254 source and rendered into legacy and adaptive Android assets with a safe-area inset and a cream adaptive background.</p>
+
+<p>Profile customization was expanded beyond a generic settings list. Users choose a template and an accent palette:</p>
+
+<ul><li>Minimal Gallery</li>
+<li>Art Journal</li>
+<li>Vintage Museum</li>
+<li>Colorful Scrapbook</li>
+<li>Modern Curator</li>
+</ul>
+<p>Each combination produces a visibly distinct page background. The design uses stronger tints than the earlier nearly invisible pastels, while keeping body text readable. Theme cards in the editor show the actual palette, and the saved profile uses the same mapping.</p>
+
+<figure><img src="PHASE_15_THEME_SWATCHES.png" alt="Profile theme backgrounds"/><figcaption>Profile theme backgrounds</figcaption></figure>
+
+<p><em>Every template/accent background in the final palette mapping.</em></p>
+
+<p>The profile also supports featured works selected explicitly by the user. Saved and liked works remain private unless featured. The profile editor has an always-visible back control, a Cancel action, reliable Android back handling, and a Save flow that returns to Profile. These navigation guarantees were added after a physical-device bug in which the return control could disappear.</p>
+
+<hr/>
+
+<h2 class="page-start">8. System Overview and Technology Stack</h2>
+
+<table><thead><tr><th>Layer</th><th>Technology</th><th>Product contribution</th></tr></thead><tbody>
+<tr><td>Client</td><td>Flutter / Dart</td><td>Single Android/iOS codebase and consistent UI</td></tr>
+<tr><td>State/navigation</td><td>Riverpod, GoRouter</td><td>Reactive session/profile state and route guards</td></tr>
+<tr><td>Authentication</td><td>Firebase Auth</td><td>Email/password identity and session restoration</td></tr>
+<tr><td>Data</td><td>Cloud Firestore</td><td>Catalog, artists, profiles, owner-scoped interactions</td></tr>
+<tr><td>Backend</td><td>FastAPI / Python</td><td>Authenticated recommendation API and scoring</td></tr>
+<tr><td>Deployment</td><td>Render free web service</td><td>Public HTTPS backend endpoint</td></tr>
+<tr><td>Images</td><td>Museum CDN/IIIF URLs</td><td>Source-specific delivery and attribution</td></tr>
+<tr><td>Testing</td><td>Flutter test, pytest, Node test, Firebase Emulator</td><td>Product, API, data, and security verification</td></tr>
+</tbody></table>
+
+<figure><img src="arttaste-architecture.svg" alt="System architecture"/><figcaption>System architecture</figcaption></figure>
+
+<p><em>ArtTaste system architecture. Museum images remain at their source institutions; catalog metadata is normalized in Firestore.</em></p>
+
+<p>The architecture keeps trust boundaries simple. The Flutter client reads the catalog and writes only owner-scoped profile/interaction data permitted by Firestore rules. The recommendation service verifies Firebase ID tokens with the Admin SDK and reads profile/catalog data server-side. Ordinary clients cannot write catalog records.</p>
+
+<hr/>
+
+<h2 class="page-start">9. Testing, Evaluation, and Final Results</h2>
+
+<table><thead><tr><th>Validation</th><th>Final result</th></tr></thead><tbody>
+<tr><td>Flutter tests</td><td><strong>182 passed</strong></td></tr>
+<tr><td>Backend tests</td><td><strong>72 passed</strong></td></tr>
+<tr><td>Data tests</td><td><strong>172 passed</strong></td></tr>
+<tr><td>Firestore rules tests</td><td><strong>51 passed</strong></td></tr>
+<tr><td>Flutter analysis</td><td><strong>No issues</strong></td></tr>
+<tr><td>Python compilation</td><td><strong>Passed</strong></td></tr>
+<tr><td>Flutter dependency resolution</td><td><strong>Passed</strong></td></tr>
+<tr><td>Final APK build</td><td><strong>Passed</strong></td></tr>
+</tbody></table>
+
+<p>The tests cover authentication and registration cleanup, profile persistence, theme mapping and contrast, onboarding availability, image headers and fallbacks, recommendation categories and diversity, Firestore owner rules, catalog validation, and staging datasets.</p>
+
+<h3>Production and device evidence</h3>
+
+<ul><li>Production Firebase project: <code>arttaste-5f8bc</code>.</li>
+<li>Production catalog verified read-only: 144 artworks / 49 artists / 62 paintings.</li>
+<li>Render endpoint: <code>https://arttaste-recommendation-trial.onrender.com</code>.</li>
+<li>The production APK installed over the existing app with the matching debug certificate and without clearing data.</li>
+<li>Existing session restoration, themes, CMA/Met images, new catalog items, and authenticated recommendations were observed on the physical device.</li>
+<li>AIC image URLs and host-scoped headers were verified at HTTP level; direct AIC rendering was not forced because it would require changing the test account’s preferences.</li>
+<li>The final icon and Phase 18 navigation APK was rebuilt but has not yet been installed. Its back button and launcher icon therefore remain pending physical confirmation.</li>
+</ul>
+<hr/>
+
+<h2>10. Limitations of the Current Version</h2>
+
+<p class="numbered">1. <strong>Coverage is uneven.</strong> Abstract Art remains extremely limited; Surrealism, Contemporary Art, Digital Art, and the Contemporary period are empty.</p>
+<p class="numbered">2. <strong>Painting-specific depth is not universal.</strong> Expressionism has no paintings, and several themes have only a few.</p>
+<p class="numbered">3. <strong>The recommender is rule-based.</strong> It does not learn latent taste or use an LLM. Its strength is transparency, not open-ended intelligence.</p>
+<p class="numbered">4. <strong>The artist-diversity cap reduces some exact-category results.</strong> This is a deliberate trade-off.</p>
+<p class="numbered">5. <strong>Render free-tier cold starts are slow.</strong> The app has a longer timeout and loading state, but the first request can take close to a minute.</p>
+<p class="numbered">6. <strong>Image delivery depends on museum hosts.</strong> AIC’s header requirement and institutional rate limits are operational constraints.</p>
+<p class="numbered">7. <strong>The final icon/navigation APK is not yet physically installed.</strong> The previous production build was device-tested; the latest build awaits installation.</p>
+<p class="numbered">8. <strong>This is a course demonstration, not a commercial service.</strong> There is no production billing, advertising marketplace, or public social graph.</p>
+
+<hr/>
+
+<h2 class="page-start">11. Future Vision and Development Opportunities</h2>
+
+<h3>A. Tumblr-inspired personal art profiles</h3>
+
+<p>ArtTaste profiles could become expressive personal art spaces rather than preference summaries. Future work could allow flexible layouts, richer background and typography controls, user-curated sections, personal notes and art-journal entries, and optional public/private presentation. The goal is to let a profile communicate an artistic identity rather than merely list checkboxes. These are proposals; the current profile offers templates, accents, featured works, and private collection data, but not free-form layouts or public profiles.</p>
+
+<h3>B. More developed Hidden Gems</h3>
+
+<p>Hidden Gems currently surfaces underrepresented works connected to the user’s taste. A future version could add a dedicated discovery space, stronger editorial criteria, better balance between famous and lesser-known artists, themed selections, and explanations of why each work is a hidden gem. Editorial curation could sit alongside algorithmic selection rather than replacing it.</p>
+
+<h3>C. Better sponsored content and cultural partnerships</h3>
+
+<p>Sponsored content is intentionally labelled and separated from organic ranking. Future development could support museum and gallery partnerships, exhibition promotions, sponsored editorial collections, and relevance based on declared interests. Any sponsorship must remain unmistakably labelled and must never masquerade as an organic recommendation. A real advertising marketplace and billing system are not implemented.</p>
+
+<h3>D. Profile achievements and discovery milestones</h3>
+
+<p>The current profile shows an identity summary, preferences, featured works, and collection counts. Future achievements could include discovery milestones, movement or artist exploration badges, personal statistics, and optional progress indicators. These should encourage curiosity without turning ArtTaste into a competitive social network. No achievement system is implemented today.</p>
+
+<h3>E. Recommendation and catalog expansion</h3>
+
+<p>The most concrete next step is broader, better-verified coverage: more abstract art, surrealism, contemporary art, digital art, and painting-specific works. A larger catalog could support richer explanations, more diverse artist recommendations, and a better balance between familiar and unfamiliar material. Expansion must preserve rights, attribution, and taxonomy accuracy.</p>
+
+<h3>F. Community and editorial possibilities</h3>
+
+<p>Optional sharing of personal collections, curated thematic collections, art-related notes, artist stories, and carefully designed community features could deepen engagement. These ideas should be introduced slowly and should not turn the product into a generic social feed.</p>
+
+<hr/>
+
+<h2 class="page-start">12. Conclusion</h2>
+
+<p>ArtTaste achieves a coherent, end-to-end art discovery experience: a user can create an account, express taste, receive explainable recommendations, inspect genuine artworks, save a private collection, and shape a personal visual profile. The final system is supported by a verified 144-work catalog, owner-scoped security rules, an authenticated backend, 477 automated tests across four suites, clean static analysis, and a production-configured Android build.</p>
+
+<p>Its most important design decision is honesty. The app distinguishes explicit preferences from inferred signals, labels sponsored content, separates movements from themes, splits total coverage from painting coverage, and hides empty categories instead of pretending they work. That same honesty defines the remaining work: broader and more balanced collections, a more expressive profile, stronger Hidden Gems, thoughtful cultural partnerships, and a final physical verification of the latest icon and navigation build.</p>
+
+<hr/>
+
+<h2 class="page-start">13. References</h2>
+
+<p class="numbered">1. Flutter documentation — https://docs.flutter.dev/</p>
+<p class="numbered">2. Dart documentation — https://dart.dev/guides</p>
+<p class="numbered">3. Riverpod documentation — https://riverpod.dev/</p>
+<p class="numbered">4. GoRouter documentation — https://pub.dev/packages/go_router</p>
+<p class="numbered">5. Firebase Authentication documentation — https://firebase.google.com/docs/auth</p>
+<p class="numbered">6. Cloud Firestore documentation — https://firebase.google.com/docs/firestore</p>
+<p class="numbered">7. FastAPI documentation — https://fastapi.tiangolo.com/</p>
+<p class="numbered">8. Render documentation — https://render.com/docs</p>
+<p class="numbered">9. The Metropolitan Museum of Art Collection API — https://metmuseum.github.io/</p>
+<p class="numbered">10. The Met Open Access — https://www.metmuseum.org/hubs/open-access</p>
+<p class="numbered">11. Cleveland Museum of Art Open Access API — https://openaccess-api.clevelandart.org/</p>
+<p class="numbered">12. Art Institute of Chicago API — https://api.artic.edu/docs/</p>
+<p class="numbered">13. Firebase Security Rules — https://firebase.google.com/docs/rules</p>
+<p class="numbered">14. Cloudflare R2 documentation — https://developers.cloudflare.com/r2/</p>
+<p class="numbered">15. Project repository — https://github.com/tuanaatly-code/ArtTaste-Project</p>
+
+<p>All URLs were accessed during project work completed in December 2026.</p></body></html>

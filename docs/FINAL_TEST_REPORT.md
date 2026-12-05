@@ -37,7 +37,7 @@ No demo account, saved interaction, artwork, artist, or Emulator export was dele
 ### Command
 
 ```powershell
-cd <repo>\app
+cd C:\Users\tuana\Documents\deepseek-harness\default-workspace\arttaste\app
 flutter test
 ```
 
@@ -57,7 +57,7 @@ The suite covers authentication widgets, routing and redirect states, onboarding
 ### Command
 
 ```powershell
-cd <repo>\app
+cd C:\Users\tuana\Documents\deepseek-harness\default-workspace\arttaste\app
 flutter analyze
 ```
 
@@ -73,7 +73,7 @@ EXIT 0
 ### Command
 
 ```powershell
-cd <repo>
+cd C:\Users\tuana\Documents\deepseek-harness\default-workspace\arttaste
 services\recommendation\.venv\Scripts\python.exe -m pytest services\recommendation\tests -q
 ```
 
@@ -102,7 +102,7 @@ These tests use dependency overrides/mocks for most API and repository behavior.
 ### Command
 
 ```powershell
-cd <repo>
+cd C:\Users\tuana\Documents\deepseek-harness\default-workspace\arttaste
 data\.venv\Scripts\python.exe -m unittest discover -s data\tests -p "test_*.py" -q
 ```
 
@@ -231,7 +231,7 @@ No R2 object was created, modified, or deleted.
 ### Build command
 
 ```powershell
-cd <repo>\app
+cd C:\Users\tuana\Documents\deepseek-harness\default-workspace\arttaste\app
 flutter build apk --debug `
   --dart-define=USE_FIREBASE_EMULATOR=true `
   --dart-define=FIREBASE_EMULATOR_HOST=127.0.0.1 `

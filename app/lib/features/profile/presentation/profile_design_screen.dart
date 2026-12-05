@@ -45,7 +45,14 @@ class _ProfileDesignScreenState extends ConsumerState<ProfileDesignScreen> {
     }
     if (profile == null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Profile Design')),
+        appBar: AppBar(
+          leading: IconButton(
+            tooltip: 'Back to profile',
+            icon: const Icon(Icons.arrow_back),
+            onPressed: _leaveEditor,
+          ),
+          title: const Text('Profile Design'),
+        ),
         body: const Center(child: Text('Sign in to design your profile.')),
       );
     }
@@ -67,12 +74,25 @@ class _ProfileDesignScreenState extends ConsumerState<ProfileDesignScreen> {
         if (artworkById[id] != null) artworkById[id]!,
     ]..sort((left, right) => left.title.compareTo(right.title));
 
-    return Scaffold(
-      appBar: AppBar(title: const Text('Profile Design')),
-      body: SafeArea(
-        child: ListView(
-          padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
-          children: [
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _leaveEditor();
+      },
+      child: Scaffold(
+        appBar: AppBar(
+          automaticallyImplyLeading: false,
+          leading: IconButton(
+            tooltip: 'Back to profile',
+            icon: const Icon(Icons.arrow_back),
+            onPressed: _leaveEditor,
+          ),
+          title: const Text('Profile Design'),
+        ),
+        body: SafeArea(
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+            children: [
             Text('Make it yours.', style: textTheme.displaySmall),
             const SizedBox(height: 6),
             Text(
@@ -99,6 +119,7 @@ class _ProfileDesignScreenState extends ConsumerState<ProfileDesignScreen> {
                 for (final template in ProfileTemplates.all)
                   _TemplateChoice(
                     id: template,
+                    accentId: draft.accentId,
                     selected: draft.templateId == template,
                     onTap: () {
                       setState(() {
@@ -202,20 +223,50 @@ class _ProfileDesignScreenState extends ConsumerState<ProfileDesignScreen> {
                   ),
                 ),
             const SizedBox(height: 24),
-            FilledButton(
-              onPressed: _saving ? null : () => _save(profile),
-              child: _saving
-                  ? const SizedBox(
-                      width: 18,
-                      height: 18,
-                      child: CircularProgressIndicator(strokeWidth: 2),
-                    )
-                  : const Text('Save profile design'),
+            Row(
+              children: [
+                TextButton(
+                  onPressed: _saving ? null : _leaveEditor,
+                  child: const Text('Cancel'),
+                ),
+                const Spacer(),
+                FilledButton(
+                  onPressed: _saving ? null : () => _save(profile),
+                  child: _saving
+                      ? const SizedBox(
+                          width: 18,
+                          height: 18,
+                          child: CircularProgressIndicator(strokeWidth: 2),
+                        )
+                      : const Text('Save profile design'),
+                ),
+              ],
             ),
           ],
         ),
       ),
+      ),
     );
+  }
+
+  /// Returns to Profile through the active GoRouter stack when possible.
+  ///
+  /// The editor can also be the first route after a direct link/restoration.
+  /// In that case there is nothing to pop, so route explicitly to Profile
+  /// rather than leaving the user without a visible return action.
+  void _leaveEditor() {
+    final router = GoRouter.maybeOf(context);
+    if (router != null && router.canPop()) {
+      router.pop();
+      return;
+    }
+    if (Navigator.of(context).canPop()) {
+      Navigator.of(context).pop();
+      return;
+    }
+    if (router != null) {
+      router.go('/profile');
+    }
   }
 
   Future<void> _save(UserProfile profile) async {
@@ -266,11 +317,13 @@ class _ProfileDesignScreenState extends ConsumerState<ProfileDesignScreen> {
 class _TemplateChoice extends StatelessWidget {
   const _TemplateChoice({
     required this.id,
+    required this.accentId,
     required this.selected,
     required this.onTap,
   });
 
   final String id;
+  final String accentId;
   final bool selected;
   final VoidCallback onTap;
 
@@ -284,10 +337,10 @@ class _TemplateChoice extends StatelessWidget {
         width: 160,
         padding: const EdgeInsets.all(13),
         decoration: BoxDecoration(
-          color: selected ? const Color(0xFFF2E3D8) : ArtTasteColors.surface,
+          color: profileBackgroundColor(id, accentId),
           borderRadius: BorderRadius.circular(14),
           border: Border.all(
-            color: selected ? ArtTasteColors.accent : ArtTasteColors.line,
+            color: selected ? ArtTasteColors.ink : ArtTasteColors.line,
             width: selected ? 2 : 1,
           ),
         ),

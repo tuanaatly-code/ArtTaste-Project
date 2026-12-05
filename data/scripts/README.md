@@ -265,7 +265,7 @@ data/.venv/Scripts/python.exe data/scripts/migrate_images_to_r2.py `
 # Explicit upload after R2 and source-image access are approved
 $env:R2_ACCOUNT_ID = "<cloudflare-account-id>"
 $env:R2_ACCESS_KEY_ID = "<r2-access-key>"
-$env:R2_SECRET_ACCESS_KEY=<set-only-in-local-environment>
+$env:R2_SECRET_ACCESS_KEY = "<r2-secret-key>"
 $env:R2_BUCKET = "<bucket-name>"
 $env:R2_PUBLIC_BASE_URL = "https://<public-r2-host>"
 

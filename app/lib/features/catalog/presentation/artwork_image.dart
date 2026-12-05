@@ -7,9 +7,26 @@ import '../../../app/theme.dart';
 /// like a generic script. Keep this non-sensitive identifier consistent for
 /// every artwork image request.
 const artworkImageUserAgent = 'ArtTaste/1.0 (art discovery app)';
+const artworkAicUserAgent = 'ArtTaste/1.0 (art discovery app)';
 const artworkImageHeaders = <String, String>{
   'User-Agent': artworkImageUserAgent,
 };
+
+/// AIC's IIIF server requires both its namespaced identifier and a normal
+/// client User-Agent. Keep the AIC-only header scoped to AIC image URLs so
+/// unrelated image hosts receive exactly the existing request headers.
+Map<String, String> artworkHeadersFor(String url) {
+  final uri = Uri.tryParse(url);
+  if (uri != null &&
+      uri.host == 'www.artic.edu' &&
+      uri.path.startsWith('/iiif/2/')) {
+    return const {
+      'User-Agent': artworkImageUserAgent,
+      'AIC-User-Agent': artworkAicUserAgent,
+    };
+  }
+  return artworkImageHeaders;
+}
 
 class ArtworkImage extends StatelessWidget {
   const ArtworkImage({
@@ -41,7 +58,7 @@ class ArtworkImage extends StatelessWidget {
       color: ArtTasteColors.surface,
       child: CachedNetworkImage(
         imageUrl: url,
-        httpHeaders: artworkImageHeaders,
+        httpHeaders: artworkHeadersFor(url),
         memCacheWidth: memCacheWidth,
         fit: fit,
         width: expand ? double.infinity : null,

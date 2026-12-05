@@ -370,6 +370,34 @@ describe('users/{uid} read and update', () => {
     );
   });
 
+  it('rejects non-string featured artwork IDs', async () => {
+    await createAliceProfile();
+    await assertFails(
+      updateDoc(doc(dbFor('alice', 'alice@example.com'), 'users/alice'), {
+        profileDesign: {
+          templateId: 'minimal_gallery',
+          accentId: 'warm',
+          featuredArtworkIds: [123],
+        },
+        updatedAt: serverTimestamp(),
+      }),
+    );
+  });
+
+  it('allows an empty featured artwork list', async () => {
+    await createAliceProfile();
+    await assertSucceeds(
+      updateDoc(doc(dbFor('alice', 'alice@example.com'), 'users/alice'), {
+        profileDesign: {
+          templateId: 'minimal_gallery',
+          accentId: 'neutral',
+          featuredArtworkIds: [],
+        },
+        updatedAt: serverTimestamp(),
+      }),
+    );
+  });
+
   it('allows onboarding completion with valid preferences', async () => {
     await createAliceProfile();
     const db = dbFor('alice', 'alice@example.com');
@@ -664,6 +692,61 @@ describe('users/{uid}/interactions/{artworkId}', () => {
     );
     await assertFails(
       setDoc(doc(db, 'artists/artist_1'), { name: 'Changed' }),
+    );
+  });
+});
+
+describe('catalog and sponsored-content access', () => {
+  async function seedCatalogAndCampaigns() {
+    await testEnv.withSecurityRulesDisabled(async (context) => {
+      const adminDb = context.firestore();
+      await setDoc(doc(adminDb, 'artworks/met_catalog'), {
+        artworkId: 'met_catalog',
+        title: 'Fixture artwork',
+        artworkType: 'painting',
+      });
+      await setDoc(doc(adminDb, 'artists/artist_catalog'), {
+        artistId: 'artist_catalog',
+        name: 'Fixture artist',
+        artistType: 'individual',
+      });
+      await setDoc(doc(adminDb, 'sponsored_content/active_campaign'), {
+        status: 'active',
+        title: 'Active campaign',
+      });
+      await setDoc(doc(adminDb, 'sponsored_content/inactive_campaign'), {
+        status: 'inactive',
+        title: 'Inactive campaign',
+      });
+    });
+  }
+
+  it('allows signed-in catalog reads and rejects anonymous catalog reads', async () => {
+    await seedCatalogAndCampaigns();
+    const db = dbFor('alice', 'alice@example.com');
+    await assertSucceeds(getDoc(doc(db, 'artworks/met_catalog')));
+    await assertSucceeds(getDoc(doc(db, 'artists/artist_catalog')));
+    await assertFails(getDoc(doc(anonymousDb(), 'artworks/met_catalog')));
+    await assertFails(getDoc(doc(anonymousDb(), 'artists/artist_catalog')));
+  });
+
+  it('keeps catalog writes prohibited for clients', async () => {
+    await seedCatalogAndCampaigns();
+    const db = dbFor('alice', 'alice@example.com');
+    await assertFails(updateDoc(doc(db, 'artworks/met_catalog'), { title: 'Changed' }));
+    await assertFails(
+      updateDoc(doc(db, 'artists/artist_catalog'), { name: 'Changed' }),
+    );
+  });
+
+  it('allows only active sponsored-content reads to signed-in users', async () => {
+    await seedCatalogAndCampaigns();
+    const db = dbFor('alice', 'alice@example.com');
+    await assertSucceeds(getDoc(doc(db, 'sponsored_content/active_campaign')));
+    await assertFails(getDoc(doc(db, 'sponsored_content/inactive_campaign')));
+    await assertFails(getDoc(doc(anonymousDb(), 'sponsored_content/active_campaign')));
+    await assertFails(
+      updateDoc(doc(db, 'sponsored_content/active_campaign'), { title: 'Changed' }),
     );
   });
 });

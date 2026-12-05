@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../app/theme.dart';
+import '../../../core/constants/art_taste_availability.dart';
 import '../../auth/application/auth_providers.dart';
 import '../../catalog/application/catalog_providers.dart';
 import '../../catalog/domain/artwork.dart';
@@ -134,7 +135,11 @@ class OnboardingScreen extends ConsumerWidget {
                                 spacing: 10,
                                 runSpacing: 10,
                                 children: [
-                                  for (final option in step.options)
+                                  for (final option
+                                      in ArtTasteAvailability.optionsFor(
+                                        step.category.name,
+                                        step.options,
+                                      ))
                                     step.category == OnboardingCategory.colors
                                         ? _ColorSwatch(
                                             key: ValueKey('color-$option'),
@@ -171,6 +176,19 @@ class OnboardingScreen extends ConsumerWidget {
                                           ),
                                 ],
                               ),
+                              if (ArtTasteAvailability.hasLimitedOptions(
+                                step.category.name,
+                                step.options,
+                              )) ...[
+                                const SizedBox(height: 12),
+                                Text(
+                                  'Limited selection: some options have fewer '
+                                  'works while the collection grows.',
+                                  style: textTheme.bodySmall?.copyWith(
+                                    color: ArtTasteColors.muted,
+                                  ),
+                                ),
+                              ],
                               if (step.category ==
                                       OnboardingCategory.movements ||
                                   step.category ==

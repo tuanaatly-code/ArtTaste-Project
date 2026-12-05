@@ -1,0 +1,51 @@
+[
+  {
+    "artistId": "artist_louis_marcoussis",
+    "name": "Louis Marcoussis",
+    "artistType": "individual",
+    "sourceArtistId": "34885",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_raymond_duchamp_villon",
+    "name": "Raymond Duchamp-Villon",
+    "artistType": "individual",
+    "sourceArtistId": "18963",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_maria_blanchard",
+    "name": "María Blanchard",
+    "artistType": "individual",
+    "sourceArtistId": "715332",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_juan_gris",
+    "name": "Juan Gris",
+    "artistType": "individual",
+    "sourceArtistId": "2151",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_piet_mondrian",
+    "name": "Piet Mondrian",
+    "artistType": "individual",
+    "sourceArtistId": "3204",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_leon_kroll",
+    "name": "Leon Kroll",
+    "artistType": "individual",
+    "sourceArtistId": "14223",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_roelant_savery",
+    "name": "Roelant Savery",
+    "artistType": "individual",
+    "sourceArtistId": "12953",
+    "schemaVersion": 1
+  }
+]

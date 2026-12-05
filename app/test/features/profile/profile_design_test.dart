@@ -105,6 +105,55 @@ void main() {
     }
   });
 
+  test('palette backgrounds are visibly distinct, not barely tinted', () {
+    for (final template in ProfileTemplates.all) {
+      final values = [
+        for (final accent in ProfileAccents.all)
+          profileBackgroundColor(template, accent),
+      ];
+      for (var left = 0; left < values.length; left++) {
+        for (var right = left + 1; right < values.length; right++) {
+          expect(
+            _colorDistance(values[left], values[right]),
+            greaterThan(0.025),
+            reason: '$template: palette $left and $right are too close',
+          );
+        }
+      }
+    }
+  });
+
+  test('every palette is distinguishable by its accent swatch', () {
+    final colors = {
+      for (final accent in ProfileAccents.all) profileAccentColor(accent),
+    };
+    expect(colors.length, ProfileAccents.all.length);
+    for (final accent in ProfileAccents.all) {
+      final background = profileBackgroundColor(
+        ProfileTemplates.minimalGallery,
+        accent,
+      );
+      expect(
+        _colorDistance(background, profileAccentColor(accent)),
+        greaterThan(0.10),
+        reason: '$accent accent is too close to its page background',
+      );
+    }
+  });
+
+  test('editorial ink remains readable on every palette background', () {
+    for (final template in ProfileTemplates.all) {
+      for (final accent in ProfileAccents.all) {
+        final background = profileBackgroundColor(template, accent);
+        expect(
+          _contrast(ArtTasteColors.ink, background),
+          greaterThanOrEqualTo(7.0),
+          reason: '$template/$accent ink contrast',
+        );
+      }
+    }
+  });
+
   test('every palette has readable foreground colors on light and accent', () {
     for (final accent in ProfileAccents.all) {
       final onLight = profileAccentOnLight(accent);
@@ -141,4 +190,11 @@ double _contrast(Color first, Color second) {
       ? secondLuminance
       : firstLuminance;
   return (lighter + 0.05) / (darker + 0.05);
+}
+
+double _colorDistance(Color first, Color second) {
+  final red = (first.r - second.r).abs();
+  final green = (first.g - second.g).abs();
+  final blue = (first.b - second.b).abs();
+  return (red + green + blue) / 3;
 }

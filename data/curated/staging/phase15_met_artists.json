@@ -1,0 +1,65 @@
+[
+  {
+    "artistId": "artist_pinturicchio",
+    "name": "Pinturicchio",
+    "artistType": "individual",
+    "sourceArtistId": "165062",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_william_etty",
+    "name": "William Etty",
+    "artistType": "individual",
+    "sourceArtistId": "166238",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_angelica_kauffmann",
+    "name": "Angelica Kauffmann",
+    "artistType": "individual",
+    "sourceArtistId": "162023",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_frederic_leighton",
+    "name": "Frederic, Lord Leighton",
+    "artistType": "individual",
+    "sourceArtistId": "107910",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_unidentified_indian_punjab_hills",
+    "name": "Unidentified artist (India, Punjab Hills, Guler)",
+    "artistType": "unknown",
+    "sourceArtistId": "unidentified",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_genki_komai_ki",
+    "name": "Genki (Komai Ki)",
+    "artistType": "individual",
+    "sourceArtistId": "12077",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_jozef_israels",
+    "name": "Jozef Israëls",
+    "artistType": "individual",
+    "sourceArtistId": "107818",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_german_painter",
+    "name": "German Painter",
+    "artistType": "unknown",
+    "sourceArtistId": "127868",
+    "schemaVersion": 1
+  },
+  {
+    "artistId": "artist_francesco_zuccarelli",
+    "name": "Francesco Zuccarelli",
+    "artistType": "individual",
+    "sourceArtistId": "162787",
+    "schemaVersion": 1
+  }
+]

@@ -36,7 +36,7 @@ npm run test:rules
 This starts the Firestore emulator, runs the rules tests, and shuts the emulator
 down. It does not deploy anything.
 
-Current rules result: **46 tests passed**.
+Current rules result: **35 tests passed**.
 
 ## Project setup
 

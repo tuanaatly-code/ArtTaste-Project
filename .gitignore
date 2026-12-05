@@ -83,3 +83,6 @@ Thumbs.db
 
 # Generated coverage
 coverage/
+
+# Local SDKs, caches, and device tooling
+tools/

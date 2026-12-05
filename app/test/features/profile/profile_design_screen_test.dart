@@ -119,6 +119,72 @@ void main() {
     );
   }
 
+  Widget stackedApp() {
+    final router = GoRouter(
+      initialLocation: '/home',
+      routes: [
+        GoRoute(
+          path: '/home',
+          builder: (context, state) => const _HomeEntry(),
+        ),
+        GoRoute(
+          path: '/profile',
+          builder: (context, state) => const _ProfileEntry(),
+        ),
+        GoRoute(
+          path: '/profile/design',
+          builder: (context, state) => const ProfileDesignScreen(),
+        ),
+      ],
+    );
+    return ProviderScope(
+      overrides: [
+        authStateProvider.overrideWith(
+          (ref) => Stream<AppUser?>.value(
+            const AppUser(uid: 'ada', email: 'ada@example.com'),
+          ),
+        ),
+        userProfileRepositoryProvider.overrideWithValue(profiles),
+        interactionRepositoryProvider.overrideWithValue(interactions),
+        artworkCatalogProvider.overrideWith(
+          (ref) => Stream<List<Artwork>>.value(catalog),
+        ),
+      ],
+      child: MaterialApp.router(
+        theme: buildArtTasteTheme(),
+        routerConfig: router,
+      ),
+    );
+  }
+
+  testWidgets('save preserves Profile back navigation to the previous screen', (
+    tester,
+  ) async {
+    profiles.currentProfile = profile();
+    await tester.pumpWidget(stackedApp());
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Open profile'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Open design'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Art Journal'));
+    await tester.scrollUntilVisible(
+      find.text('Save profile design'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.ensureVisible(find.text('Save profile design'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Save profile design'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Profile Design'), findsNothing);
+    expect(find.byType(BackButton), findsOneWidget);
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    expect(find.text('Home'), findsOneWidget);
+  });
+
   testWidgets('back remains available while profile data loads', (tester) async {
     profiles.delayProfile = true;
     await tester.pumpWidget(routedApp());
@@ -475,11 +541,33 @@ class _ProfileEntry extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('My ArtTaste')),
+      appBar: AppBar(
+        title: const Text('My ArtTaste'),
+        leading: context.canPop()
+            ? BackButton(onPressed: () => context.pop())
+            : null,
+      ),
       body: Center(
         child: FilledButton(
           onPressed: () => context.push('/profile/design'),
           child: const Text('Open design'),
+        ),
+      ),
+    );
+  }
+}
+
+class _HomeEntry extends StatelessWidget {
+  const _HomeEntry();
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Home')),
+      body: Center(
+        child: FilledButton(
+          onPressed: () => context.push('/profile'),
+          child: const Text('Open profile'),
         ),
       ),
     );

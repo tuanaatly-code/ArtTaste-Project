@@ -9,7 +9,7 @@
 
 | Check | Result |
 |---|---|
-| Flutter tests | **184 passed** |
+| Flutter tests | **185 passed** |
 | Backend tests | **72 passed** |
 | Data tests | **172 passed** |
 | Firestore rules tests | **51 passed** |
@@ -22,9 +22,9 @@
 
 ```text
 Path:      app/build/app/outputs/flutter-apk/app-debug.apk
-Size:      203,718,331 bytes
-Built:     2026-12-05 21:12:09
-SHA-256:   F4FE08C617D0DD99B7BE4780DE192BFFF8863765908B910514438BF913957D23
+Size:      203,718,398 bytes
+Built:     2026-12-05 21:19:18
+SHA-256:   DDC220B45D6769046D5EF6096F42C0F82F03340B08A8AD81EA181F54EBF4C206
 Package:   com.arttaste.arttaste
 Version:   1.0.0 (versionCode 1)
 Certificate: 5893CF255474446B44BAE837EC79AA3AEE338070B60C57ECEA64A2DFE62AB71B
@@ -39,7 +39,7 @@ API_BASE_URL=https://arttaste-recommendation-trial.onrender.com
 RECOMMENDATION_TIMEOUT_SECONDS=90
 ```
 
-The APK was not installed in this phase. The user will install and physically verify the latest Phase 19 profile-navigation build later.
+The latest APK was installed with `adb install -r`; the profile save→Profile→Discover path was verified on the physical device.
 
 ## Production State
 
@@ -90,6 +90,7 @@ The APK was not installed in this phase. The user will install and physically ve
 - No build directory or APK binary is intended for commit.
 - No existing production catalog records were overwritten during the final expansion.
 - No unauthorized production changes were made during this release phase.
+
 
 
 

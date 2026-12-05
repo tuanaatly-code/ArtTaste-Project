@@ -263,19 +263,21 @@ class _ProfileDesignScreenState extends ConsumerState<ProfileDesignScreen> {
   /// The editor can also be the first route after a direct link/restoration.
   /// In that case there is nothing to pop, so route explicitly to Profile
   /// rather than leaving the user without a visible return action.
-  void _leaveEditor() {
+  bool _leaveEditor() {
     final router = GoRouter.maybeOf(context);
     if (router != null && router.canPop()) {
       router.pop();
-      return;
+      return true;
     }
     if (Navigator.of(context).canPop()) {
       Navigator.of(context).pop();
-      return;
+      return true;
     }
     if (router != null) {
       router.go('/profile');
+      return true;
     }
+    return false;
   }
 
   Future<void> _save(UserProfile profile) async {
@@ -304,14 +306,11 @@ class _ProfileDesignScreenState extends ConsumerState<ProfileDesignScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Profile design saved.')),
       );
-      // Return to the profile route explicitly. A plain Navigator.pop() was
-      // not reliable inside the GoRouter page stack, leaving the design route
-      // visible after a successful write.
-      final router = GoRouter.maybeOf(context);
-      if (router != null) {
-        router.go('/profile');
-      } else {
-        Navigator.of(context).pop();
+      // Pop only the editor. Using go('/profile') here replaced the whole
+      // stack and made Profile a root screen, so its AppBar lost the back
+      // arrow to Discover after a successful save.
+      if (!_leaveEditor() && mounted) {
+        setState(() => _saving = false);
       }
     } catch (_) {
       if (!mounted) return;

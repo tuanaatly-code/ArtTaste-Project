@@ -39,8 +39,17 @@ class _ProfileDesignScreenState extends ConsumerState<ProfileDesignScreen> {
 
     final textTheme = Theme.of(context).textTheme;
     if (profileState.isLoading && !_initialized) {
-      return const Scaffold(
-        body: Center(child: CircularProgressIndicator()),
+      return Scaffold(
+        appBar: AppBar(
+          automaticallyImplyLeading: false,
+          leading: IconButton(
+            tooltip: 'Back to profile',
+            icon: const Icon(Icons.arrow_back),
+            onPressed: _leaveEditor,
+          ),
+          title: const Text('Profile Design'),
+        ),
+        body: const Center(child: CircularProgressIndicator()),
       );
     }
     if (profile == null) {

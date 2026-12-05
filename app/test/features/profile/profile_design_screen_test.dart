@@ -119,6 +119,38 @@ void main() {
     );
   }
 
+  testWidgets('back remains available while profile data loads', (tester) async {
+    profiles.delayProfile = true;
+    await tester.pumpWidget(routedApp());
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Open design'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 500));
+
+    expect(find.text('Profile Design'), findsOneWidget);
+    expect(find.byTooltip('Back to profile'), findsOneWidget);
+
+    await tester.tap(find.byTooltip('Back to profile'));
+    await tester.pumpAndSettle();
+    expect(find.text('My ArtTaste'), findsWidgets);
+  });
+
+  testWidgets('back remains after choosing a new design', (tester) async {
+    profiles.currentProfile = profile();
+    await tester.pumpWidget(routedApp());
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Open design'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Art Journal'));
+    await tester.pumpAndSettle();
+    expect(find.byTooltip('Back to profile'), findsOneWidget);
+
+    await tester.tap(find.byTooltip('Back to profile'));
+    await tester.pumpAndSettle();
+    expect(find.text('Profile Design'), findsNothing);
+  });
+
   testWidgets('profile → design keeps a visible back control to profile', (
     tester,
   ) async {

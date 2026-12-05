@@ -1,4 +1,4 @@
-# ArtTaste â€” Final Release Checklist
+﻿# ArtTaste Ã¢â‚¬â€ Final Release Checklist
 
 **Date:** 5 December 2026  
 **Release:** Final course-delivery version
@@ -9,7 +9,7 @@
 
 | Check | Result |
 |---|---|
-| Flutter tests | **182 passed** |
+| Flutter tests | **184 passed** |
 | Backend tests | **72 passed** |
 | Data tests | **172 passed** |
 | Firestore rules tests | **51 passed** |
@@ -22,9 +22,9 @@
 
 ```text
 Path:      app/build/app/outputs/flutter-apk/app-debug.apk
-Size:      203,718,378 bytes
-Built:     2026-12-05 20:47:19
-SHA-256:   CB97AB03C134913B089DDE00EE2BF0AEAA689858089DE388317EFDECFA3DE84C
+Size:      203,718,331 bytes
+Built:     2026-12-05 21:12:09
+SHA-256:   F4FE08C617D0DD99B7BE4780DE192BFFF8863765908B910514438BF913957D23
 Package:   com.arttaste.arttaste
 Version:   1.0.0 (versionCode 1)
 Certificate: 5893CF255474446B44BAE837EC79AA3AEE338070B60C57ECEA64A2DFE62AB71B
@@ -39,7 +39,7 @@ API_BASE_URL=https://arttaste-recommendation-trial.onrender.com
 RECOMMENDATION_TIMEOUT_SECONDS=90
 ```
 
-The APK was not installed in this phase. The user will install and physically verify the Phase 18 icon/navigation build later.
+The APK was not installed in this phase. The user will install and physically verify the latest Phase 19 profile-navigation build later.
 
 ## Production State
 
@@ -71,8 +71,8 @@ The APK was not installed in this phase. The user will install and physically ve
 
 - Repository: `https://github.com/tuanaatly-code/ArtTaste-Project`
 - Branch: `main`
-- Commit hash: `fc326a2`
-- Push result: **Pushed to origin/main**
+- Commit hash: **pending final Phase 19 commit**
+- Push result: **pending**
 
 ## Known Limitations
 
@@ -82,7 +82,7 @@ The APK was not installed in this phase. The user will install and physically ve
 4. Cubism + Painting returns four matches due the per-artist cap.
 5. Render cold starts can take about a minute.
 6. AIC rendering was verified at HTTP/header level; direct on-device AIC display was not forced through a preference change.
-7. Phase 18 APK icon/navigation changes are not yet physically installed.
+7. Phase 19 profile-editor loading-navigation fix is not yet physically installed. The gallery icon/navigation build also remains pending physical confirmation.
 
 ## Final Safety Confirmation
 
@@ -90,6 +90,8 @@ The APK was not installed in this phase. The user will install and physically ve
 - No build directory or APK binary is intended for commit.
 - No existing production catalog records were overwritten during the final expansion.
 - No unauthorized production changes were made during this release phase.
+
+
 
 
 

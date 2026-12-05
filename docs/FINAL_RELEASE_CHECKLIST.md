@@ -54,7 +54,7 @@ The APK was not installed in this phase. The user will install and physically ve
 
 - Markdown: `docs/ARTTASTE_FINAL_PROJECT_REPORT.md`
 - PDF: `docs/ARTTASTE_FINAL_PROJECT_REPORT.pdf`
-- PDF page count: **15 A4 pages**
+- PDF page count: **13 A4 pages**
 - Product-focused structure, genuine feed screenshot, architecture and recommendation diagrams, theme comparison
 
 ## Icon and Navigation
@@ -69,7 +69,7 @@ The APK was not installed in this phase. The user will install and physically ve
 
 - Repository: `https://github.com/tuanaatly-code/ArtTaste-Project`
 - Branch: `main`
-- Commit hash: `41c9420`
+- Commit hash: `fc326a2`
 - Push result: **Pushed to origin/main**
 
 ## Known Limitations
@@ -88,5 +88,6 @@ The APK was not installed in this phase. The user will install and physically ve
 - No build directory or APK binary is intended for commit.
 - No existing production catalog records were overwritten during the final expansion.
 - No unauthorized production changes were made during this release phase.
+
 
 

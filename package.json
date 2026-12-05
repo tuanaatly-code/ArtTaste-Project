@@ -1,0 +1,15 @@
+{
+  "name": "arttaste-dev",
+  "private": true,
+  "description": "Local development tooling for ArtTaste (Firebase emulators and rules tests)",
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^13.4.0",
+    "firebase-tools": "15.36.0"
+  },
+  "scripts": {
+    "firebase": "firebase",
+    "emulators": "firebase emulators:start --config firebase/firebase.json",
+    "test:rules": "firebase emulators:exec --config firebase/firebase.json --project demo-arttaste --only firestore \"node firebase/tests/firestore.rules.test.js\""
+  }
+}

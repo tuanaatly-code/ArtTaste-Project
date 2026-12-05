@@ -1,0 +1,60 @@
+{
+  "artworkCount": 120,
+  "artistCount": 29,
+  "artistWorkDistribution": {
+    "1": 3,
+    "2": 2,
+    "3": 4,
+    "4": 4,
+    "5": 15,
+    "10": 1
+  },
+  "artistsWith3to5Works": 23,
+  "byMovement": {
+    "baroque": 20,
+    "impressionism": 16,
+    "post_impressionism": 19,
+    "renaissance": 15,
+    "unmapped": 45,
+    "expressionism": 5
+  },
+  "byType": {
+    "painting": 45,
+    "photography": 20,
+    "sculpture": 15,
+    "printmaking": 20,
+    "drawing": 20
+  },
+  "byPeriod": {
+    "baroque": 23,
+    "19th_century": 72,
+    "renaissance": 15,
+    "modern": 10
+  },
+  "missingFields": {
+    "title": 0,
+    "artist": 0,
+    "imageUrl": 0,
+    "description": 120,
+    "creationDate": 4,
+    "artMovement": 45,
+    "artworkType": 0,
+    "colors": 0,
+    "themes": 0,
+    "historicalPeriod": 0,
+    "creditLine": 0,
+    "license": 0,
+    "sourceUrl": 0,
+    "sourceArtistId": 0,
+    "sourceArtistRole": 0
+  },
+  "publicDomainCount": 120,
+  "licenseCounts": {
+    "CC0": 120
+  },
+  "sourceAttributionCount": 120,
+  "imagesChecked": 120,
+  "imagesDecoded": 120,
+  "imageErrors": [],
+  "errors": []
+}

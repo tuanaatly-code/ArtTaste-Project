@@ -1,0 +1,27 @@
+{
+  "artworkCount": 20,
+  "artistCount": 14,
+  "byMovement": {
+    "baroque": 4,
+    "impressionism": 3,
+    "post_impressionism": 3,
+    "renaissance": 2,
+    "unmapped": 7,
+    "expressionism": 1
+  },
+  "byType": {
+    "painting": 7,
+    "photography": 3,
+    "sculpture": 3,
+    "printmaking": 4,
+    "drawing": 3
+  },
+  "byPeriod": {
+    "baroque": 4,
+    "19th_century": 13,
+    "renaissance": 2,
+    "modern": 1
+  },
+  "imageErrors": [],
+  "errors": []
+}

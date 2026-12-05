@@ -1,0 +1,128 @@
+[
+  {
+    "artistId": "artist_frans_hals",
+    "name": "Frans Hals",
+    "biography": "Dutch, Antwerp 1582/83–1666 Haarlem",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161974"
+  },
+  {
+    "artistId": "artist_alfred_sisley",
+    "name": "Alfred Sisley",
+    "biography": "British, Paris 1839–1899 Moret-sur-Loing",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "165111"
+  },
+  {
+    "artistId": "artist_paul_cezanne",
+    "name": "Paul Cézanne",
+    "biography": "French, Aix-en-Provence 1839–1906 Aix-en-Provence",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161761"
+  },
+  {
+    "artistId": "artist_giovanni_bellini",
+    "name": "Giovanni Bellini",
+    "biography": "Italian, Venice, 1424/26–1516 Venice",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161668"
+  },
+  {
+    "artistId": "artist_edgar_degas",
+    "name": "Edgar Degas",
+    "biography": "French, Paris 1834–1917 Paris",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161821"
+  },
+  {
+    "artistId": "artist_julia_margaret_cameron",
+    "name": "Julia Margaret Cameron",
+    "biography": "British (born India), Calcutta 1815–1879 Kalutara, Ceylon",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "54935"
+  },
+  {
+    "artistId": "artist_auguste_rodin",
+    "name": "Auguste Rodin",
+    "biography": "French, Paris 1840–1917 Meudon",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162325"
+  },
+  {
+    "artistId": "artist_jean_baptiste_carpeaux",
+    "name": "Jean-Baptiste Carpeaux",
+    "biography": "French, Valenciennes 1827–1875 Courbevoie",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "163344"
+  },
+  {
+    "artistId": "artist_rembrandt_rembrandt_van_rijn",
+    "name": "Rembrandt (Rembrandt van Rijn)",
+    "biography": "Dutch, Leiden 1606–1669 Amsterdam",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162297"
+  },
+  {
+    "artistId": "artist_franz_marc",
+    "name": "Franz Marc",
+    "biography": "German, 1880–1916",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "90377"
+  },
+  {
+    "artistId": "artist_berthe_morisot",
+    "name": "Berthe Morisot",
+    "biography": "French, Bourges 1841–1895 Paris",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162143"
+  },
+  {
+    "artistId": "artist_henri_de_toulouse_lautrec",
+    "name": "Henri de Toulouse-Lautrec",
+    "biography": "French, Albi 1864–1901 Saint-André-du-Bois",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162561"
+  },
+  {
+    "artistId": "artist_nicolas_poussin",
+    "name": "Nicolas Poussin",
+    "biography": "French, Les Andelys 1594–1665 Rome",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162270"
+  },
+  {
+    "artistId": "artist_titian_tiziano_vecellio",
+    "name": "Titian (Tiziano Vecellio)",
+    "biography": "Italian, Pieve di Cadore ca. 1485/90?–1576 Venice",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162552"
+  }
+]

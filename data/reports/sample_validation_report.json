@@ -1,0 +1,405 @@
+{
+  "generatedAt": "2026-11-17T12:49:03+00:00",
+  "source": "Met Open Access CSV + Object API",
+  "sampleTarget": 20,
+  "targetTypes": {
+    "painting": 7,
+    "photography": 3,
+    "sculpture": 3,
+    "printmaking": 4,
+    "drawing": 3
+  },
+  "candidatesEvaluated": 20,
+  "acceptedCount": 20,
+  "rejectedCount": 0,
+  "skippedCount": 5,
+  "acceptedByMovement": {
+    "baroque": 4,
+    "impressionism": 3,
+    "post_impressionism": 3,
+    "renaissance": 2,
+    "unmapped": 7,
+    "expressionism": 1
+  },
+  "acceptedByType": {
+    "painting": 7,
+    "photography": 3,
+    "sculpture": 3,
+    "printmaking": 4,
+    "drawing": 3
+  },
+  "acceptedByPeriod": {
+    "baroque": 4,
+    "19th_century": 13,
+    "renaissance": 2,
+    "modern": 1
+  },
+  "acceptedByColor": {
+    "dark": 3,
+    "neutral": 7,
+    "cool": 3,
+    "warm": 10,
+    "pastel": 2
+  },
+  "missingOptionalFields": {
+    "description": 20,
+    "creationDate": 0,
+    "artMovement": 7,
+    "historicalPeriod": 0,
+    "creditLine": 0
+  },
+  "rejections": [],
+  "skips": [
+    {
+      "artworkId": "met_196489",
+      "reason": "sample artist diversity limit"
+    },
+    {
+      "artworkId": "met_191851",
+      "reason": "sample artist diversity limit"
+    },
+    {
+      "artworkId": "met_204668",
+      "reason": "sample artist diversity limit"
+    },
+    {
+      "artworkId": "met_330129",
+      "reason": "sample artist diversity limit"
+    },
+    {
+      "artworkId": "met_334238",
+      "reason": "sample artist diversity limit"
+    }
+  ],
+  "records": [
+    {
+      "artworkId": "met_436617",
+      "title": "Portrait of a Bearded Man with a Ruff",
+      "artist": "Frans Hals",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145927.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436617",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "dark",
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque"
+    },
+    {
+      "artworkId": "met_437680",
+      "title": "The Bridge at Villeneuve-la-Garenne",
+      "artist": "Alfred Sisley",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-041.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437680",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "architecture",
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_435871",
+      "title": "Gardanne",
+      "artist": "Paul Cézanne",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-047.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435871",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_435644",
+      "title": "Madonna and Child",
+      "artist": "Giovanni Bellini",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT301874.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435644",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "renaissance"
+    },
+    {
+      "artworkId": "met_436618",
+      "title": "Anna van der Aar (born 1576/77, died after 1626)",
+      "artist": "Frans Hals",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP171420.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436618",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque"
+    },
+    {
+      "artworkId": "met_437682",
+      "title": "View of Marly-le-Roi from Coeur-Volant",
+      "artist": "Alfred Sisley",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP130325.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437682",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_435874",
+      "title": "The House with the Cracked Walls",
+      "artist": "Paul Cézanne",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1943.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435874",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "architecture",
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_263608",
+      "title": "Paul Poujaud, Mme. Arthur Fontaine, and Degas",
+      "artist": "Edgar Degas",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP352702.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/263608",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture",
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_260359",
+      "title": "[Ceylonese Group by a Tree]",
+      "artist": "Julia Margaret Cameron",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP295243.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/260359",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_284452",
+      "title": "Paule Gobillard, Jeannie Gobillard, Julie Manet, and Geneviève Mallarmé",
+      "artist": "Edgar Degas",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT4714.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/284452",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_191843",
+      "title": "Honoré de Balzac",
+      "artist": "Auguste Rodin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP229757.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/191843",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_191850",
+      "title": "The Head of Mrs. Russell",
+      "artist": "Auguste Rodin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-13617-016.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/191850",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "dark",
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_205721",
+      "title": "Napoléon III (1808–1873), Emperor of the French",
+      "artist": "Jean-Baptiste Carpeaux",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP225836.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/205721",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_334627",
+      "title": "St. Jerome Reading",
+      "artist": "Rembrandt (Rembrandt van Rijn)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814405.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/334627",
+      "artMovement": "baroque",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "baroque"
+    },
+    {
+      "artworkId": "met_360179",
+      "title": "The Riding School",
+      "artist": "Franz Marc",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825310.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/360179",
+      "artMovement": "expressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "modern"
+    },
+    {
+      "artworkId": "met_336387",
+      "title": "Landscape (Tree-trunks near a River)",
+      "artist": "Berthe Morisot",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884480.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/336387",
+      "artMovement": "impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_333995",
+      "title": "Aristide Bruant, at His Cabaret",
+      "artist": "Henri de Toulouse-Lautrec",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP371473.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/333995",
+      "artMovement": "post_impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century"
+    },
+    {
+      "artworkId": "met_335240",
+      "title": "Bacchanal",
+      "artist": "Nicolas Poussin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP807962.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335240",
+      "artMovement": "baroque",
+      "artworkType": "drawing",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "mythology"
+      ],
+      "historicalPeriod": "baroque"
+    },
+    {
+      "artworkId": "met_337067",
+      "title": "Two Satyrs in a Landscape",
+      "artist": "Titian (Tiziano Vecellio)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811857.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/337067",
+      "artMovement": "renaissance",
+      "artworkType": "drawing",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "mythology"
+      ],
+      "historicalPeriod": "renaissance"
+    },
+    {
+      "artworkId": "met_334224",
+      "title": "Scene in a Tavern at Civita Vecchia",
+      "artist": "Jean-Baptiste Carpeaux",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805558.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/334224",
+      "artMovement": null,
+      "artworkType": "drawing",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "everyday_life"
+      ],
+      "historicalPeriod": "19th_century"
+    }
+  ],
+  "candidateCount": 120
+}

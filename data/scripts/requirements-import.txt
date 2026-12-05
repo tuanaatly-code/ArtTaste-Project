@@ -1,0 +1,3 @@
+# Optional, only for Emulator seeding and R2 image migration.
+firebase-admin>=7.0,<8.0
+boto3>=1.35,<2.0

@@ -1,0 +1,624 @@
+{
+  "generatedAt": "2026-11-17T13:15:25+00:00",
+  "source": "Met Open Access CSV",
+  "csvRows": 503378,
+  "publicDomainRows": 260481,
+  "mappedArtistRows": 5393,
+  "metadataEligibleRows": 2050,
+  "movementCoverage": {
+    "abstract_art": {
+      "eligibleRows": 0,
+      "byType": {},
+      "isTargetGapCandidate": true
+    },
+    "baroque": {
+      "eligibleRows": 203,
+      "byType": {
+        "printmaking": 95,
+        "drawing": 28,
+        "painting": 80
+      },
+      "isTargetGapCandidate": false
+    },
+    "contemporary_art": {
+      "eligibleRows": 0,
+      "byType": {},
+      "isTargetGapCandidate": true
+    },
+    "cubism": {
+      "eligibleRows": 0,
+      "byType": {},
+      "isTargetGapCandidate": true
+    },
+    "expressionism": {
+      "eligibleRows": 12,
+      "byType": {
+        "printmaking": 8,
+        "drawing": 4
+      },
+      "isTargetGapCandidate": false
+    },
+    "impressionism": {
+      "eligibleRows": 76,
+      "byType": {
+        "sculpture": 1,
+        "photography": 5,
+        "drawing": 14,
+        "printmaking": 18,
+        "painting": 38
+      },
+      "isTargetGapCandidate": false
+    },
+    "post_impressionism": {
+      "eligibleRows": 94,
+      "byType": {
+        "printmaking": 35,
+        "drawing": 18,
+        "painting": 41
+      },
+      "isTargetGapCandidate": false
+    },
+    "renaissance": {
+      "eligibleRows": 216,
+      "byType": {
+        "printmaking": 161,
+        "drawing": 14,
+        "painting": 41
+      },
+      "isTargetGapCandidate": false
+    },
+    "surrealism": {
+      "eligibleRows": 0,
+      "byType": {},
+      "isTargetGapCandidate": true
+    }
+  },
+  "unmappedCoverage": {
+    "eligibleRows": 1449,
+    "byType": {
+      "sculpture": 16,
+      "painting": 14,
+      "drawing": 19,
+      "printmaking": 952,
+      "photography": 448
+    }
+  },
+  "tagMatches": {
+    "cubism": {},
+    "surrealism": {},
+    "abstract": {
+      "rows": 29
+    },
+    "contemporary": {}
+  },
+  "artists": [
+    {
+      "artist": "Albrecht Dürer",
+      "movement": "renaissance",
+      "publicDomainRows": 717,
+      "metadataEligibleRows": 106
+    },
+    {
+      "artist": "Utagawa Hiroshige",
+      "movement": null,
+      "publicDomainRows": 664,
+      "metadataEligibleRows": 491
+    },
+    {
+      "artist": "James McNeill Whistler",
+      "movement": null,
+      "publicDomainRows": 502,
+      "metadataEligibleRows": 194
+    },
+    {
+      "artist": "Katsushika Hokusai",
+      "movement": null,
+      "publicDomainRows": 360,
+      "metadataEligibleRows": 195
+    },
+    {
+      "artist": "Jacques Callot",
+      "movement": null,
+      "publicDomainRows": 315,
+      "metadataEligibleRows": 20
+    },
+    {
+      "artist": "Rembrandt (Rembrandt van Rijn)",
+      "movement": "baroque",
+      "publicDomainRows": 310,
+      "metadataEligibleRows": 119
+    },
+    {
+      "artist": "Carleton E. Watkins",
+      "movement": null,
+      "publicDomainRows": 225,
+      "metadataEligibleRows": 213
+    },
+    {
+      "artist": "Giovanni Battista Piranesi",
+      "movement": null,
+      "publicDomainRows": 166,
+      "metadataEligibleRows": 16
+    },
+    {
+      "artist": "Honoré Daumier",
+      "movement": null,
+      "publicDomainRows": 164,
+      "metadataEligibleRows": 20
+    },
+    {
+      "artist": "William Hogarth",
+      "movement": null,
+      "publicDomainRows": 161,
+      "metadataEligibleRows": 37
+    },
+    {
+      "artist": "Lucas Cranach the Elder",
+      "movement": "renaissance",
+      "publicDomainRows": 157,
+      "metadataEligibleRows": 40
+    },
+    {
+      "artist": "Albrecht Altdorfer",
+      "movement": "renaissance",
+      "publicDomainRows": 131,
+      "metadataEligibleRows": 20
+    },
+    {
+      "artist": "Edgar Degas",
+      "movement": "impressionism",
+      "publicDomainRows": 127,
+      "metadataEligibleRows": 25
+    },
+    {
+      "artist": "William Henry Fox Talbot",
+      "movement": null,
+      "publicDomainRows": 104,
+      "metadataEligibleRows": 55
+    },
+    {
+      "artist": "Henri de Toulouse-Lautrec",
+      "movement": "post_impressionism",
+      "publicDomainRows": 92,
+      "metadataEligibleRows": 15
+    },
+    {
+      "artist": "Julia Margaret Cameron",
+      "movement": null,
+      "publicDomainRows": 82,
+      "metadataEligibleRows": 67
+    },
+    {
+      "artist": "Auguste Rodin",
+      "movement": null,
+      "publicDomainRows": 78,
+      "metadataEligibleRows": 10
+    },
+    {
+      "artist": "Paul Gauguin",
+      "movement": "post_impressionism",
+      "publicDomainRows": 61,
+      "metadataEligibleRows": 24
+    },
+    {
+      "artist": "Camille Pissarro",
+      "movement": "impressionism",
+      "publicDomainRows": 53,
+      "metadataEligibleRows": 34
+    },
+    {
+      "artist": "Alexander Gardner",
+      "movement": null,
+      "publicDomainRows": 49,
+      "metadataEligibleRows": 20
+    },
+    {
+      "artist": "Timothy H. O'Sullivan",
+      "movement": null,
+      "publicDomainRows": 45,
+      "metadataEligibleRows": 8
+    },
+    {
+      "artist": "Roger Fenton",
+      "movement": null,
+      "publicDomainRows": 41,
+      "metadataEligibleRows": 22
+    },
+    {
+      "artist": "Egon Schiele",
+      "movement": "expressionism",
+      "publicDomainRows": 40,
+      "metadataEligibleRows": 9
+    },
+    {
+      "artist": "Paul Cézanne",
+      "movement": "post_impressionism",
+      "publicDomainRows": 37,
+      "metadataEligibleRows": 17
+    },
+    {
+      "artist": "Odilon Redon",
+      "movement": "post_impressionism",
+      "publicDomainRows": 35,
+      "metadataEligibleRows": 9
+    },
+    {
+      "artist": "Peter Paul Rubens",
+      "movement": "baroque",
+      "publicDomainRows": 35,
+      "metadataEligibleRows": 9
+    },
+    {
+      "artist": "Gustave Le Gray",
+      "movement": null,
+      "publicDomainRows": 34,
+      "metadataEligibleRows": 22
+    },
+    {
+      "artist": "Augustus Saint-Gaudens",
+      "movement": null,
+      "publicDomainRows": 33,
+      "metadataEligibleRows": 4
+    },
+    {
+      "artist": "Mathew B. Brady",
+      "movement": null,
+      "publicDomainRows": 30,
+      "metadataEligibleRows": 20
+    },
+    {
+      "artist": "Vincent van Gogh",
+      "movement": "post_impressionism",
+      "publicDomainRows": 28,
+      "metadataEligibleRows": 18
+    },
+    {
+      "artist": "Anthony van Dyck",
+      "movement": "baroque",
+      "publicDomainRows": 26,
+      "metadataEligibleRows": 15
+    },
+    {
+      "artist": "Jean-Baptiste Carpeaux",
+      "movement": null,
+      "publicDomainRows": 26,
+      "metadataEligibleRows": 6
+    },
+    {
+      "artist": "Annibale Carracci",
+      "movement": "baroque",
+      "publicDomainRows": 23,
+      "metadataEligibleRows": 7
+    },
+    {
+      "artist": "Georges Seurat",
+      "movement": "post_impressionism",
+      "publicDomainRows": 23,
+      "metadataEligibleRows": 10
+    },
+    {
+      "artist": "Raphael (Raffaello Sanzio or Santi)",
+      "movement": "renaissance",
+      "publicDomainRows": 22,
+      "metadataEligibleRows": 4
+    },
+    {
+      "artist": "Andrea Mantegna",
+      "movement": "renaissance",
+      "publicDomainRows": 21,
+      "metadataEligibleRows": 6
+    },
+    {
+      "artist": "Wilhelm Lehmbruck",
+      "movement": "expressionism",
+      "publicDomainRows": 20,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Hans Holbein the Younger",
+      "movement": "renaissance",
+      "publicDomainRows": 18,
+      "metadataEligibleRows": 17
+    },
+    {
+      "artist": "Michelangelo Buonarroti",
+      "movement": "renaissance",
+      "publicDomainRows": 16,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Nadar",
+      "movement": null,
+      "publicDomainRows": 16,
+      "metadataEligibleRows": 11
+    },
+    {
+      "artist": "Rembrandt",
+      "movement": "baroque",
+      "publicDomainRows": 16,
+      "metadataEligibleRows": 10
+    },
+    {
+      "artist": "Andrew Joseph Russell",
+      "movement": null,
+      "publicDomainRows": 15,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "Amedeo Modigliani",
+      "movement": null,
+      "publicDomainRows": 14,
+      "metadataEligibleRows": 3
+    },
+    {
+      "artist": "Eugène Boudin",
+      "movement": "impressionism",
+      "publicDomainRows": 14,
+      "metadataEligibleRows": 3
+    },
+    {
+      "artist": "Jacob van Ruisdael",
+      "movement": "baroque",
+      "publicDomainRows": 14,
+      "metadataEligibleRows": 12
+    },
+    {
+      "artist": "Nicolas Poussin",
+      "movement": "baroque",
+      "publicDomainRows": 14,
+      "metadataEligibleRows": 4
+    },
+    {
+      "artist": "Frans Hals",
+      "movement": "baroque",
+      "publicDomainRows": 13,
+      "metadataEligibleRows": 10
+    },
+    {
+      "artist": "Hans Memling",
+      "movement": "renaissance",
+      "publicDomainRows": 13,
+      "metadataEligibleRows": 4
+    },
+    {
+      "artist": "Antonio Canova",
+      "movement": null,
+      "publicDomainRows": 12,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Giorgio Vasari",
+      "movement": "renaissance",
+      "publicDomainRows": 11,
+      "metadataEligibleRows": 3
+    },
+    {
+      "artist": "Alfred Sisley",
+      "movement": "impressionism",
+      "publicDomainRows": 10,
+      "metadataEligibleRows": 7
+    },
+    {
+      "artist": "Oscar Gustav Rejlander",
+      "movement": null,
+      "publicDomainRows": 10,
+      "metadataEligibleRows": 6
+    },
+    {
+      "artist": "Johan Barthold Jongkind",
+      "movement": "impressionism",
+      "publicDomainRows": 9,
+      "metadataEligibleRows": 4
+    },
+    {
+      "artist": "Titian (Tiziano Vecellio)",
+      "movement": "renaissance",
+      "publicDomainRows": 9,
+      "metadataEligibleRows": 6
+    },
+    {
+      "artist": "Berthe Morisot",
+      "movement": "impressionism",
+      "publicDomainRows": 8,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "Donatello",
+      "movement": null,
+      "publicDomainRows": 8,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Gustave Doré",
+      "movement": null,
+      "publicDomainRows": 8,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "Gian Lorenzo Bernini",
+      "movement": null,
+      "publicDomainRows": 7,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Giovanni Bellini",
+      "movement": "renaissance",
+      "publicDomainRows": 7,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "Leonardo da Vinci",
+      "movement": "renaissance",
+      "publicDomainRows": 7,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Peter Henry Emerson",
+      "movement": null,
+      "publicDomainRows": 7,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "Pieter de Hooch",
+      "movement": "baroque",
+      "publicDomainRows": 7,
+      "metadataEligibleRows": 6
+    },
+    {
+      "artist": "Benvenuto Cellini",
+      "movement": "renaissance",
+      "publicDomainRows": 6,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Bertel Thorvaldsen",
+      "movement": null,
+      "publicDomainRows": 6,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Andrea del Verrocchio",
+      "movement": null,
+      "publicDomainRows": 5,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Hiram Powers",
+      "movement": null,
+      "publicDomainRows": 5,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Johannes Vermeer",
+      "movement": "baroque",
+      "publicDomainRows": 5,
+      "metadataEligibleRows": 5
+    },
+    {
+      "artist": "Philippe de Champaigne",
+      "movement": "baroque",
+      "publicDomainRows": 5,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "Francisco de Zurbarán",
+      "movement": "baroque",
+      "publicDomainRows": 4,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Rogier van der Weyden",
+      "movement": "renaissance",
+      "publicDomainRows": 4,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "Jan Steen",
+      "movement": "baroque",
+      "publicDomainRows": 3,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "Titian",
+      "movement": "renaissance",
+      "publicDomainRows": 3,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "August Macke",
+      "movement": "expressionism",
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Caravaggio (Michelangelo Merisi)",
+      "movement": "baroque",
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Franz Marc",
+      "movement": "expressionism",
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 2
+    },
+    {
+      "artist": "François Rude",
+      "movement": null,
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Georges Lemmen",
+      "movement": "post_impressionism",
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Georges de La Tour",
+      "movement": "baroque",
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Gerrit Dou",
+      "movement": "baroque",
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Jan van Eyck",
+      "movement": "renaissance",
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Jean-Baptiste Pigalle",
+      "movement": null,
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Luca della Robbia",
+      "movement": null,
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Pieter Bruegel the Elder",
+      "movement": "renaissance",
+      "publicDomainRows": 2,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Artemisia Gentileschi",
+      "movement": "baroque",
+      "publicDomainRows": 1,
+      "metadataEligibleRows": 0
+    },
+    {
+      "artist": "Bronzino",
+      "movement": "renaissance",
+      "publicDomainRows": 1,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Frans Snyders",
+      "movement": "baroque",
+      "publicDomainRows": 1,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Gustave Caillebotte",
+      "movement": "impressionism",
+      "publicDomainRows": 1,
+      "metadataEligibleRows": 1
+    },
+    {
+      "artist": "Raphael",
+      "movement": "renaissance",
+      "publicDomainRows": 1,
+      "metadataEligibleRows": 1
+    }
+  ]
+}

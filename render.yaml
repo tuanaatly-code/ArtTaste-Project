@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: arttaste-recommendation-trial
+    runtime: python
+    plan: free
+    rootDir: services/recommendation
+    buildCommand: pip install .
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: ARTTASTE_ENVIRONMENT
+        value: production
+      - key: ARTTASTE_ENABLE_PREVIEW
+        value: "false"
+      - key: ARTTASTE_FIREBASE_EMULATOR_MODE
+        value: "false"
+      - key: ARTTASTE_FIREBASE_PROJECT_ID
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false

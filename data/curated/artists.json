@@ -1,0 +1,263 @@
+[
+  {
+    "artistId": "artist_jean_baptiste_pigalle",
+    "name": "Jean-Baptiste Pigalle",
+    "biography": "French, 1714–1785",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "34065"
+  },
+  {
+    "artistId": "artist_carleton_e_watkins",
+    "name": "Carleton E. Watkins",
+    "biography": "American, 1829–1916",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "54840"
+  },
+  {
+    "artistId": "artist_gustave_le_gray",
+    "name": "Gustave Le Gray",
+    "biography": "French, 1820–1884",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "55136"
+  },
+  {
+    "artistId": "artist_eugene_boudin",
+    "name": "Eugène Boudin",
+    "biography": "French, Honfleur 1824–1898 Deauville",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161704"
+  },
+  {
+    "artistId": "artist_jacques_callot",
+    "name": "Jacques Callot",
+    "biography": "French, Nancy 1592–1635 Nancy",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161736"
+  },
+  {
+    "artistId": "artist_antonio_canova",
+    "name": "Antonio Canova",
+    "biography": "Italian, Possagno 1757–1822 Venice",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161742"
+  },
+  {
+    "artistId": "artist_paul_cezanne",
+    "name": "Paul Cézanne",
+    "biography": "French, Aix-en-Provence 1839–1906 Aix-en-Provence",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161761"
+  },
+  {
+    "artistId": "artist_edgar_degas",
+    "name": "Edgar Degas",
+    "biography": "French, Paris 1834–1917 Paris",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161821"
+  },
+  {
+    "artistId": "artist_anthony_van_dyck",
+    "name": "Anthony van Dyck",
+    "biography": "Flemish, Antwerp 1599–1641 London",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161858"
+  },
+  {
+    "artistId": "artist_paul_gauguin",
+    "name": "Paul Gauguin",
+    "biography": "French, Paris 1848–1903 Atuona, Hiva Oa, Marquesas Islands",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161924"
+  },
+  {
+    "artistId": "artist_vincent_van_gogh",
+    "name": "Vincent van Gogh",
+    "biography": "Dutch, Zundert 1853–1890 Auvers-sur-Oise",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161947"
+  },
+  {
+    "artistId": "artist_frans_hals",
+    "name": "Frans Hals",
+    "biography": "Dutch, Antwerp 1582/83–1666 Haarlem",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161974"
+  },
+  {
+    "artistId": "artist_hans_holbein_the_younger",
+    "name": "Hans Holbein the Younger",
+    "biography": "German, Augsburg 1497/98–1543 London",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "161994"
+  },
+  {
+    "artistId": "artist_hans_memling",
+    "name": "Hans Memling",
+    "biography": "Netherlandish, Seligenstadt, active by 1465–died 1494 Bruges",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162119"
+  },
+  {
+    "artistId": "artist_amedeo_modigliani",
+    "name": "Amedeo Modigliani",
+    "biography": "Italian, Livorno 1884–1920 Paris",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162130"
+  },
+  {
+    "artistId": "artist_camille_pissarro",
+    "name": "Camille Pissarro",
+    "biography": "French, Charlotte Amalie, Saint Thomas 1830–1903 Paris",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162257"
+  },
+  {
+    "artistId": "artist_raphael_raffaello_sanzio_or_santi",
+    "name": "Raphael (Raffaello Sanzio or Santi)",
+    "biography": "Italian, Urbino 1483–1520 Rome",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162291"
+  },
+  {
+    "artistId": "artist_rembrandt",
+    "name": "Rembrandt",
+    "biography": "Dutch, Leiden 1606–1669 Amsterdam",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162297"
+  },
+  {
+    "artistId": "artist_auguste_rodin",
+    "name": "Auguste Rodin",
+    "biography": "French, Paris 1840–1917 Meudon",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162325"
+  },
+  {
+    "artistId": "artist_augustus_saint_gaudens",
+    "name": "Augustus Saint-Gaudens",
+    "biography": "American, Dublin 1848–1907 Cornish, New Hampshire",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162366"
+  },
+  {
+    "artistId": "artist_egon_schiele",
+    "name": "Egon Schiele",
+    "biography": "Austrian, Tulln 1890–1918 Vienna",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162394"
+  },
+  {
+    "artistId": "artist_georges_seurat",
+    "name": "Georges Seurat",
+    "biography": "French, Paris 1859–1891 Paris",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162405"
+  },
+  {
+    "artistId": "artist_giorgio_vasari",
+    "name": "Giorgio Vasari",
+    "biography": "Italian, Arezzo 1511–1574 Florence",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162607"
+  },
+  {
+    "artistId": "artist_andrea_del_verrocchio",
+    "name": "Andrea del Verrocchio",
+    "biography": "Italian, Florence 1435–1488 Venice",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162637"
+  },
+  {
+    "artistId": "artist_james_mcneill_whistler",
+    "name": "James McNeill Whistler",
+    "biography": "American, Lowell, Massachusetts 1834–1903 London",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "162723"
+  },
+  {
+    "artistId": "artist_jean_baptiste_carpeaux",
+    "name": "Jean-Baptiste Carpeaux",
+    "biography": "French, Valenciennes 1827–1875 Courbevoie",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "163344"
+  },
+  {
+    "artistId": "artist_johan_barthold_jongkind",
+    "name": "Johan Barthold Jongkind",
+    "biography": "Dutch, Latrop 1819–1891 La Côte-Saint-André",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "164779"
+  },
+  {
+    "artistId": "artist_alfred_sisley",
+    "name": "Alfred Sisley",
+    "biography": "British, Paris 1839–1899 Moret-sur-Loing",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "165111"
+  },
+  {
+    "artistId": "artist_alexander_gardner",
+    "name": "Alexander Gardner",
+    "biography": "American, Glasgow, Scotland 1821–1882 Washington, D.C.",
+    "imageUrl": null,
+    "website": null,
+    "artistType": "individual",
+    "sourceArtistId": "165207"
+  }
+]

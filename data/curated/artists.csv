@@ -1,0 +1,30 @@
+artistId,name,biography,imageUrl,website,artistType,sourceArtistId
+artist_jean_baptiste_pigalle,Jean-Baptiste Pigalle,"French, 1714–1785",,,individual,34065
+artist_carleton_e_watkins,Carleton E. Watkins,"American, 1829–1916",,,individual,54840
+artist_gustave_le_gray,Gustave Le Gray,"French, 1820–1884",,,individual,55136
+artist_eugene_boudin,Eugène Boudin,"French, Honfleur 1824–1898 Deauville",,,individual,161704
+artist_jacques_callot,Jacques Callot,"French, Nancy 1592–1635 Nancy",,,individual,161736
+artist_antonio_canova,Antonio Canova,"Italian, Possagno 1757–1822 Venice",,,individual,161742
+artist_paul_cezanne,Paul Cézanne,"French, Aix-en-Provence 1839–1906 Aix-en-Provence",,,individual,161761
+artist_edgar_degas,Edgar Degas,"French, Paris 1834–1917 Paris",,,individual,161821
+artist_anthony_van_dyck,Anthony van Dyck,"Flemish, Antwerp 1599–1641 London",,,individual,161858
+artist_paul_gauguin,Paul Gauguin,"French, Paris 1848–1903 Atuona, Hiva Oa, Marquesas Islands",,,individual,161924
+artist_vincent_van_gogh,Vincent van Gogh,"Dutch, Zundert 1853–1890 Auvers-sur-Oise",,,individual,161947
+artist_frans_hals,Frans Hals,"Dutch, Antwerp 1582/83–1666 Haarlem",,,individual,161974
+artist_hans_holbein_the_younger,Hans Holbein the Younger,"German, Augsburg 1497/98–1543 London",,,individual,161994
+artist_hans_memling,Hans Memling,"Netherlandish, Seligenstadt, active by 1465–died 1494 Bruges",,,individual,162119
+artist_amedeo_modigliani,Amedeo Modigliani,"Italian, Livorno 1884–1920 Paris",,,individual,162130
+artist_camille_pissarro,Camille Pissarro,"French, Charlotte Amalie, Saint Thomas 1830–1903 Paris",,,individual,162257
+artist_raphael_raffaello_sanzio_or_santi,Raphael (Raffaello Sanzio or Santi),"Italian, Urbino 1483–1520 Rome",,,individual,162291
+artist_rembrandt,Rembrandt,"Dutch, Leiden 1606–1669 Amsterdam",,,individual,162297
+artist_auguste_rodin,Auguste Rodin,"French, Paris 1840–1917 Meudon",,,individual,162325
+artist_augustus_saint_gaudens,Augustus Saint-Gaudens,"American, Dublin 1848–1907 Cornish, New Hampshire",,,individual,162366
+artist_egon_schiele,Egon Schiele,"Austrian, Tulln 1890–1918 Vienna",,,individual,162394
+artist_georges_seurat,Georges Seurat,"French, Paris 1859–1891 Paris",,,individual,162405
+artist_giorgio_vasari,Giorgio Vasari,"Italian, Arezzo 1511–1574 Florence",,,individual,162607
+artist_andrea_del_verrocchio,Andrea del Verrocchio,"Italian, Florence 1435–1488 Venice",,,individual,162637
+artist_james_mcneill_whistler,James McNeill Whistler,"American, Lowell, Massachusetts 1834–1903 London",,,individual,162723
+artist_jean_baptiste_carpeaux,Jean-Baptiste Carpeaux,"French, Valenciennes 1827–1875 Courbevoie",,,individual,163344
+artist_johan_barthold_jongkind,Johan Barthold Jongkind,"Dutch, Latrop 1819–1891 La Côte-Saint-André",,,individual,164779
+artist_alfred_sisley,Alfred Sisley,"British, Paris 1839–1899 Moret-sur-Loing",,,individual,165111
+artist_alexander_gardner,Alexander Gardner,"American, Glasgow, Scotland 1821–1882 Washington, D.C.",,,individual,165207

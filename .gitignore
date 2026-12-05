@@ -1,0 +1,97 @@
+# Operating system and editor state
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.class
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/.gradle/
+app/android/.kotlin/
+**/GeneratedPluginRegistrant.java
+app/android/local.properties
+app/android/key.properties
+app/android/app/debug/
+app/android/app/profile/
+app/android/app/release/
+app/android/app/google-services.json
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/Flutter/Generated.xcconfig
+app/ios/Flutter/flutter_export_environment.sh
+app/ios/Flutter/Flutter.framework
+app/ios/Flutter/Flutter.podspec
+app/ios/Flutter/ephemeral/
+app/ios/Runner/GeneratedPluginRegistrant.*
+app/ios/Runner/GoogleService-Info.plist
+app/ios/Runner.xcworkspace/xcuserdata/
+app/ios/Runner.xcodeproj/xcuserdata/
+
+# Firebase client configuration generated locally by FlutterFire
+# These are required locally but are intentionally not published.
+app/lib/firebase_options.dart
+app/firebase.json
+.firebaserc
+firebase/.firebaserc
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+*.egg-info/
+pip-*/
+
+# Node tooling
+node_modules/
+.npmrc
+
+# Local Firebase emulator state and logs
+firebase/emulator-data/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+*.log
+
+# Local SDKs, caches, temporary tooling and data downloads
+tools/
+data/raw/
+data/tmp/
+data/.venv/
+*_cache/
+*_tmp/
+
+# Environment and credential files
+.env
+.env.*
+!.env.example
+service-account*.json
+*-service-account.json
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+*.app
+*.symbols

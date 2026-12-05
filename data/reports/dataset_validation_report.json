@@ -1,0 +1,2378 @@
+{
+  "generatedAt": "2026-11-18T13:50:27+00:00",
+  "source": "Met Open Access CSV + Object API",
+  "sampleTarget": 120,
+  "targetTypes": {
+    "painting": 45,
+    "photography": 20,
+    "sculpture": 15,
+    "printmaking": 20,
+    "drawing": 20
+  },
+  "maxPerArtist": 5,
+  "candidatesEvaluated": 120,
+  "acceptedCount": 120,
+  "rejectedCount": 0,
+  "skippedCount": 26,
+  "acceptedByMovement": {
+    "baroque": 20,
+    "impressionism": 16,
+    "post_impressionism": 19,
+    "renaissance": 15,
+    "unmapped": 45,
+    "expressionism": 5
+  },
+  "acceptedByType": {
+    "painting": 45,
+    "photography": 20,
+    "sculpture": 15,
+    "printmaking": 20,
+    "drawing": 20
+  },
+  "acceptedByPeriod": {
+    "baroque": 23,
+    "19th_century": 72,
+    "renaissance": 15,
+    "modern": 10
+  },
+  "acceptedByColor": {
+    "dark": 27,
+    "neutral": 36,
+    "warm": 71,
+    "cool": 11,
+    "pastel": 11
+  },
+  "missingOptionalFields": {
+    "description": 120,
+    "creationDate": 4,
+    "artMovement": 45,
+    "historicalPeriod": 0,
+    "creditLine": 0
+  },
+  "rejections": [],
+  "skips": [
+    {
+      "artworkId": "met_196489",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_335449",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_335453",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_483426",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_483431",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_483438",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_483444",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_330129",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_333810",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_333811",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_334345",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_334373",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_335536",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_335537",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_335538",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_336318",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_336327",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_13268",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_13273",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_13274",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_13275",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_337491",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_347892",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_347893",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_347940",
+      "reason": "artist diversity limit"
+    },
+    {
+      "artworkId": "met_347944",
+      "reason": "artist diversity limit"
+    }
+  ],
+  "records": [
+    {
+      "artworkId": "met_436617",
+      "title": "Portrait of a Bearded Man with a Ruff",
+      "artist": "Frans Hals",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145927.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436617",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "dark",
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161974",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436618",
+      "title": "Anna van der Aar (born 1576/77, died after 1626)",
+      "artist": "Frans Hals",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP171420.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436618",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161974",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436619",
+      "title": "Petrus Scriverius (1576–1660)",
+      "artist": "Frans Hals",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP247208.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436619",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161974",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436620",
+      "title": "Paulus Verschuur (1606–1667)",
+      "artist": "Frans Hals",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146480.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436620",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161974",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436621",
+      "title": "Portrait of a Man, Possibly Nicolaes Pietersz Duyst van Voorhout (born about 1600, died 1650)",
+      "artist": "Frans Hals",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP124055.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436621",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161974",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437680",
+      "title": "The Bridge at Villeneuve-la-Garenne",
+      "artist": "Alfred Sisley",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-041.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437680",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "architecture",
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165111",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437682",
+      "title": "View of Marly-le-Roi from Coeur-Volant",
+      "artist": "Alfred Sisley",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP130325.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437682",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165111",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437683",
+      "title": "Sahurs Meadows in Morning Sun",
+      "artist": "Alfred Sisley",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20336-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437683",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165111",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437684",
+      "title": "The Road from Moret to Saint-Mammès",
+      "artist": "Alfred Sisley",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP323408.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437684",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "architecture",
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165111",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437685",
+      "title": "The Road from Versailles to Louveciennes",
+      "artist": "Alfred Sisley",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22989-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437685",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165111",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_435871",
+      "title": "Gardanne",
+      "artist": "Paul Cézanne",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-047.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435871",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161761",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_435874",
+      "title": "The House with the Cracked Walls",
+      "artist": "Paul Cézanne",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1943.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435874",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "architecture",
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161761",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_435875",
+      "title": "Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory",
+      "artist": "Paul Cézanne",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP317780.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435875",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161761",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_435876",
+      "title": "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress",
+      "artist": "Paul Cézanne",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP320128.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435876",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161761",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_435877",
+      "title": "Mont Sainte-Victoire and the Viaduct of the Arc River Valley",
+      "artist": "Paul Cézanne",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20099-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435877",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "architecture",
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161761",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436657",
+      "title": "Benedikt von Hertenstein (born about 1495, died 1522)",
+      "artist": "Hans Holbein the Younger",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP280366.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436657",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "161994",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436658",
+      "title": "Hermann von Wedigh III (died 1560)",
+      "artist": "Hans Holbein the Younger",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP164836.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436658",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "cool",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "161994",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436659",
+      "title": "Derick Berck of Cologne",
+      "artist": "Hans Holbein the Younger",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP280854.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436659",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "cool",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "161994",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436660",
+      "title": "Portrait of a Man in Royal Livery",
+      "artist": "Hans Holbein the Younger",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP280848.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436660",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "161994",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436661",
+      "title": "William Roper (1493/94–1578)",
+      "artist": "Hans Holbein the Younger",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP331437.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436661",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "161994",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_13008",
+      "title": "Henry Irving as Philip II of Spain",
+      "artist": "James McNeill Whistler",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/ap55.49.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/13008",
+      "artMovement": null,
+      "artworkType": "painting",
+      "colors": [
+        "dark",
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162723",
+      "sourceArtistRole": "Former Attribution"
+    },
+    {
+      "artworkId": "met_13209",
+      "title": "Arrangement in Black, No. 3: Sir Henry Irving as Philip II of Spain",
+      "artist": "James McNeill Whistler",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/22V_163R4M.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/13209",
+      "artMovement": null,
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162723",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_13211",
+      "title": "Arrangement in Flesh Colour and Black: Portrait of Theodore Duret",
+      "artist": "James McNeill Whistler",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DT92.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/13211",
+      "artMovement": null,
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162723",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_13225",
+      "title": "Edward Guthrie Kennedy",
+      "artist": "James McNeill Whistler",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/ap09.222.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/13225",
+      "artMovement": null,
+      "artworkType": "painting",
+      "colors": [
+        "dark",
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162723",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437406",
+      "title": "Portrait of a Man (\"The Auctioneer\")",
+      "artist": "Rembrandt",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145912.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437406",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437408",
+      "title": "Man in a Beret",
+      "artist": "Rembrandt",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146507.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437408",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437409",
+      "title": "Portrait of a Woman",
+      "artist": "Rembrandt",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146483.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437409",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437410",
+      "title": "Portrait of a Man with a Breastplate and Plumed Hat",
+      "artist": "Rembrandt",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146482.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437410",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437411",
+      "title": "Man with a Steel Gorget",
+      "artist": "Rembrandt",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146472.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437411",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_435750",
+      "title": "Beaulieu: The Bay of Fourmis",
+      "artist": "Eugène Boudin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17451-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435750",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161704",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_435751",
+      "title": "Village by a River",
+      "artist": "Eugène Boudin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23422-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435751",
+      "artMovement": "impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161704",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436525",
+      "title": "Bouquet of Flowers in a Vase",
+      "artist": "Vincent van Gogh",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT7098.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436525",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161947",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436526",
+      "title": "First Steps, after Millet",
+      "artist": "Vincent van Gogh",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP124808.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436526",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161947",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436527",
+      "title": "The Flowering Orchard",
+      "artist": "Vincent van Gogh",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-045.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436527",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "cool"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161947",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436528",
+      "title": "Irises",
+      "artist": "Vincent van Gogh",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP346474.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436528",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161947",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436529",
+      "title": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
+      "artist": "Vincent van Gogh",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1396.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436529",
+      "artMovement": "post_impressionism",
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161947",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437055",
+      "title": "Portrait of an Old Man",
+      "artist": "Hans Memling",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP336526.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437055",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162119",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437056",
+      "title": "Tommaso di Folco Portinari (1428–1501); Maria Portinari (Maria Maddalena Baroncelli, born 1456)",
+      "artist": "Hans Memling",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-44362-005.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437056",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162119",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_437059",
+      "title": "Young Woman with a Pink",
+      "artist": "Hans Memling",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-45396-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/437059",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162119",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_459054",
+      "title": "Portrait of a Young Man",
+      "artist": "Hans Memling",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-40423-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/459054",
+      "artMovement": "renaissance",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162119",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_488903",
+      "title": "Jeanne Hébuterne",
+      "artist": "Amedeo Modigliani",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ma/web-large/DT2180.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/488903",
+      "artMovement": null,
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162130",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_488927",
+      "title": "The Italian Woman",
+      "artist": "Amedeo Modigliani",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ma/web-large/DT1438.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/488927",
+      "artMovement": null,
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162130",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_489102",
+      "title": "Girl in a Sailor's Blouse",
+      "artist": "Amedeo Modigliani",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ma/web-large/CT_2860.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/489102",
+      "artMovement": null,
+      "artworkType": "painting",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162130",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436252",
+      "title": "James Stuart (1612–1655), Duke of Richmond and Lennox",
+      "artist": "Anthony van Dyck",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25646-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436252",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161858",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_436253",
+      "title": "Lucas van Uffel (died 1637)",
+      "artist": "Anthony van Dyck",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-27908-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/436253",
+      "artMovement": "baroque",
+      "artworkType": "painting",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161858",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_263608",
+      "title": "Paul Poujaud, Mme. Arthur Fontaine, and Degas",
+      "artist": "Edgar Degas",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP352702.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/263608",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture",
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161821",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_284452",
+      "title": "Paule Gobillard, Jeannie Gobillard, Julie Manet, and Geneviève Mallarmé",
+      "artist": "Edgar Degas",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT4714.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/284452",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161821",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_284453",
+      "title": "Street Scene, La-Queue-en-Brie (Val-de-Marne)",
+      "artist": "Edgar Degas",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP252161.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/284453",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "everyday_life"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161821",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_285444",
+      "title": "[Self-Portrait with Christine and Yvonne Lerolle]",
+      "artist": "Edgar Degas",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP117520.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/285444",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161821",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_294434",
+      "title": "[Self-Portrait with Zoé Closier]",
+      "artist": "Edgar Degas",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP252163.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/294434",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161821",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_259596",
+      "title": "Antietam Bridge, On the Sharpsburg and Boonsboro Turnpike, No. 1, September 1862",
+      "artist": "Alexander Gardner",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116710.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/259596",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165207",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_259597",
+      "title": "Antietam Bridge, On the Sharpsburg and Boonsboro Turnpike, No. 2, September 1862",
+      "artist": "Alexander Gardner",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116711.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/259597",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165207",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_259598",
+      "title": "Pontoon Bridge, Across the Potomac, at Berlin, Maryland, November 1862",
+      "artist": "Alexander Gardner",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116712.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/259598",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "architecture",
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165207",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_259600",
+      "title": "Burnside Bridge, Across the Antietam, near Sharpsburg, No. 1, September 1862",
+      "artist": "Alexander Gardner",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116714.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/259600",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165207",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_259602",
+      "title": "Pontoon Bridge Across the Potomac, Berlin, October 1862",
+      "artist": "Alexander Gardner",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP274811.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/259602",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "architecture",
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "165207",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_259681",
+      "title": "El Capitan, Yosemite",
+      "artist": "Carleton E. Watkins",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP142935.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/259681",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "54840",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_259683",
+      "title": "Section of the Grizzly Giant with Galen Clark, Mariposa Grove, Yosemite",
+      "artist": "Carleton E. Watkins",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP303709.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/259683",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "54840",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_260314",
+      "title": "Vernal Fall, Yosemite",
+      "artist": "Carleton E. Watkins",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP303710.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/260314",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "54840",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_260315",
+      "title": "Yosemite Falls from Glacier Point",
+      "artist": "Carleton E. Watkins",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP-15402-002.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/260315",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "54840",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_262612",
+      "title": "View on the Columbia, Cascades",
+      "artist": "Carleton E. Watkins",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT1173.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/262612",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "54840",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_261937",
+      "title": "Brig on the Water",
+      "artist": "Gustave Le Gray",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP240624.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/261937",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "landscape",
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "55136",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_261941",
+      "title": "[The Great Wave, Sète]",
+      "artist": "Gustave Le Gray",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP223650.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/261941",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "55136",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_265065",
+      "title": "Tree Study, Forest of Fontainebleau",
+      "artist": "Gustave Le Gray",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT1123.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/265065",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "55136",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_266351",
+      "title": "Portail milieu d'Aubeterre",
+      "artist": "Gustave Le Gray",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT6799.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/266351",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "55136",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_267425",
+      "title": "Mediterranean with Mount Agde",
+      "artist": "Gustave Le Gray",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT4002.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/267425",
+      "artMovement": null,
+      "artworkType": "photography",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "landscape",
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "55136",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_191843",
+      "title": "Honoré de Balzac",
+      "artist": "Auguste Rodin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP229757.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/191843",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162325",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_191850",
+      "title": "The Head of Mrs. Russell",
+      "artist": "Auguste Rodin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-13617-016.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/191850",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "dark",
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162325",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_191851",
+      "title": "Gwen John (Study for a Muse)",
+      "artist": "Auguste Rodin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/11997.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/191851",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162325",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_204668",
+      "title": "Victor Hugo",
+      "artist": "Auguste Rodin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/186503.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/204668",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162325",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_207488",
+      "title": "Small Torso of Iris",
+      "artist": "Auguste Rodin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/ES2737.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/207488",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "mythology"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162325",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_12008",
+      "title": "Jules Bastien-Lepage",
+      "artist": "Augustus Saint-Gaudens",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DP169677.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/12008",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162366",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_12013",
+      "title": "Bessie Springs Smith White (Mrs. Stanford White)",
+      "artist": "Augustus Saint-Gaudens",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DP169691.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/12013",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162366",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_12016",
+      "title": "Robert Louis Stevenson",
+      "artist": "Augustus Saint-Gaudens",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DP169673.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/12016",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162366",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_12018",
+      "title": "Samuel Gray Ward",
+      "artist": "Augustus Saint-Gaudens",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DT11597.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/12018",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "warm",
+        "dark"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162366",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_205721",
+      "title": "Napoléon III (1808–1873), Emperor of the French",
+      "artist": "Jean-Baptiste Carpeaux",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP225836.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/205721",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "163344",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_239479",
+      "title": "Madame Defly (1785–1875)",
+      "artist": "Jean-Baptiste Carpeaux",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP311990.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/239479",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "163344",
+      "sourceArtistRole": "Maker"
+    },
+    {
+      "artworkId": "met_892699",
+      "title": "Alexandre Dumas fils",
+      "artist": "Jean-Baptiste Carpeaux",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-36659-001.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/892699",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "163344",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_204563",
+      "title": "Lady holding a bunch of flowers to her breast",
+      "artist": "Andrea del Verrocchio",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/ES7404.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/204563",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "portrait",
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162637",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_211504",
+      "title": "Venus Italica",
+      "artist": "Antonio Canova",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP108443.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/211504",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "mythology"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161742",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_200564",
+      "title": "Madame de Pompadour (1721–1764)",
+      "artist": "Jean-Baptiste Pigalle",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP221962.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/200564",
+      "artMovement": null,
+      "artworkType": "sculpture",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "34065",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_334627",
+      "title": "St. Jerome Reading",
+      "artist": "Rembrandt (Rembrandt van Rijn)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814405.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/334627",
+      "artMovement": "baroque",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_343138",
+      "title": "Saint Francis beneath a Tree, Praying",
+      "artist": "Rembrandt (Rembrandt van Rijn)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814894.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/343138",
+      "artMovement": "baroque",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_354632",
+      "title": "St. Jerome beside a Pollard Willow",
+      "artist": "Rembrandt (Rembrandt van Rijn)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814724.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/354632",
+      "artMovement": "baroque",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_354633",
+      "title": "The Three Trees",
+      "artist": "Rembrandt (Rembrandt van Rijn)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814596.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/354633",
+      "artMovement": "baroque",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "landscape",
+        "nature"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_354634",
+      "title": "Cottages and Farm Buildings with a Man Sketching",
+      "artist": "Rembrandt (Rembrandt van Rijn)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814597.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/354634",
+      "artMovement": "baroque",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "architecture",
+        "nature"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "162297",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_363667",
+      "title": "Portrait of Paris von Gütersloh",
+      "artist": "Egon Schiele",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP275006.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/363667",
+      "artMovement": "expressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162394",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_363669",
+      "title": "Portrait of Arthur Roessler",
+      "artist": "Egon Schiele",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP275008.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/363669",
+      "artMovement": "expressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162394",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_363670",
+      "title": "Portrait of Franz Hauer",
+      "artist": "Egon Schiele",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP275009.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/363670",
+      "artMovement": "expressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "pastel"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162394",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_363671",
+      "title": "Self-Portrait",
+      "artist": "Egon Schiele",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP842128.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/363671",
+      "artMovement": "expressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "pastel"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162394",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_363672",
+      "title": "Portrait of a Man",
+      "artist": "Egon Schiele",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP842129.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/363672",
+      "artMovement": "expressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "modern",
+      "sourceArtistId": "162394",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_358712",
+      "title": "The Maid at the Market",
+      "artist": "Camille Pissarro",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP821698.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/358712",
+      "artMovement": "impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "everyday_life"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162257",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_358713",
+      "title": "Chestnut Vendor, St. Martin's Market, Pontoise",
+      "artist": "Camille Pissarro",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP821711.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/358713",
+      "artMovement": "impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "everyday_life",
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162257",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_358714",
+      "title": "The Cabbage Field",
+      "artist": "Camille Pissarro",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP821715.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/358714",
+      "artMovement": "impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162257",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_358715",
+      "title": "Wooded Landscape at L'Hermitage, Pontoise",
+      "artist": "Camille Pissarro",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP108213.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/358715",
+      "artMovement": "impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "landscape",
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162257",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_358716",
+      "title": "The Cottage",
+      "artist": "Camille Pissarro",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP821709.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/358716",
+      "artMovement": "impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162257",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_337821",
+      "title": "Bretonnes à la Barrière, from the \"Volpini Suite: Dessins lithographiques\"",
+      "artist": "Paul Gauguin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DR317.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/337821",
+      "artMovement": "post_impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161924",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_337825",
+      "title": "The Joys of Brittany, from the \"Volpini Suite: Dessins lithographiques\"",
+      "artist": "Paul Gauguin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DR502.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/337825",
+      "artMovement": "post_impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161924",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_337826",
+      "title": "Washerwomen, from the \"Volpini Suite: Dessins lithographiques\"",
+      "artist": "Paul Gauguin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DR350.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/337826",
+      "artMovement": "post_impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161924",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_337827",
+      "title": "(\"Leda\") Design for a Plate: Shame on Those Who Evil Think (Honi Soit Qui Mal y Pense) ; cover illustration for the \"Volpini Suite\" entitled Lithographic Drawings (Dessins lithographiques)",
+      "artist": "Paul Gauguin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DT224098.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/337827",
+      "artMovement": "post_impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161924",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_337831",
+      "title": "Martinique Pastorals, from the \"Volpini Suite: Dessins lithographiques\"",
+      "artist": "Paul Gauguin",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DR320.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/337831",
+      "artMovement": "post_impressionism",
+      "artworkType": "printmaking",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "161924",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335426",
+      "title": "Head of an Apostle",
+      "artist": "Anthony van Dyck",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP802089.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335426",
+      "artMovement": "baroque",
+      "artworkType": "drawing",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161858",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335445",
+      "title": "Sheet of Studies of Heads",
+      "artist": "Anthony van Dyck",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP802100.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335445",
+      "artMovement": "baroque",
+      "artworkType": "drawing",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161858",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335447",
+      "title": "A Group a Trees",
+      "artist": "Anthony van Dyck",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP802097.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335447",
+      "artMovement": "baroque",
+      "artworkType": "drawing",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161858",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_340933",
+      "title": "Design for a Fountain with Rivergods and Nymphs",
+      "artist": "Giorgio Vasari",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP801597.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/340933",
+      "artMovement": "renaissance",
+      "artworkType": "drawing",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "mythology"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162607",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_340934",
+      "title": "Design for a Fountain with River Gods and Nymphs",
+      "artist": "Giorgio Vasari",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP860364.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/340934",
+      "artMovement": "renaissance",
+      "artworkType": "drawing",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "mythology"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162607",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_345837",
+      "title": "Design for the Ceiling Decoration in Vasari's House in Arezzo",
+      "artist": "Giorgio Vasari",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP812211.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/345837",
+      "artMovement": "renaissance",
+      "artworkType": "drawing",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162607",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_13260",
+      "title": "Man with Walking Stick (from Sketchbook)",
+      "artist": "James McNeill Whistler",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/193274.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/13260",
+      "artMovement": null,
+      "artworkType": "drawing",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162723",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335611",
+      "title": "Dutch Fishing Boats; verso: Sketches of Boats",
+      "artist": "Johan Barthold Jongkind",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800439.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335611",
+      "artMovement": "impressionism",
+      "artworkType": "drawing",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "164779",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335614",
+      "title": "Road near La Côte-Saint-André",
+      "artist": "Johan Barthold Jongkind",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800438.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335614",
+      "artMovement": "impressionism",
+      "artworkType": "drawing",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "landscape",
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "164779",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335617",
+      "title": "Wind Mill at Antwerp",
+      "artist": "Johan Barthold Jongkind",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800437.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335617",
+      "artMovement": "impressionism",
+      "artworkType": "drawing",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "164779",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335621",
+      "title": "Landscape",
+      "artist": "Johan Barthold Jongkind",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800938.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335621",
+      "artMovement": "impressionism",
+      "artworkType": "drawing",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "landscape",
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "164779",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_334652",
+      "title": "Embroidery; The Artist's Mother",
+      "artist": "Georges Seurat",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP808124.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/334652",
+      "artMovement": "post_impressionism",
+      "artworkType": "drawing",
+      "colors": [
+        "dark",
+        "neutral"
+      ],
+      "themes": [
+        "portrait"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162405",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_337676",
+      "title": "Landscape with Houses",
+      "artist": "Georges Seurat",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/1972.118.234.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/337676",
+      "artMovement": "post_impressionism",
+      "artworkType": "drawing",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "architecture",
+        "landscape"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162405",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_339750",
+      "title": "House at Dusk (La Cité)",
+      "artist": "Georges Seurat",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP808125.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/339750",
+      "artMovement": "post_impressionism",
+      "artworkType": "drawing",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "architecture"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162405",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_339760",
+      "title": "Courbevoie: Factories by Moonlight",
+      "artist": "Georges Seurat",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP808126.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/339760",
+      "artMovement": "post_impressionism",
+      "artworkType": "drawing",
+      "colors": [
+        "dark",
+        "neutral"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "19th_century",
+      "sourceArtistId": "162405",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_340580",
+      "title": "Judgment of Paris, after Raphael",
+      "artist": "Raphael (Raffaello Sanzio or Santi)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811339.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/340580",
+      "artMovement": "renaissance",
+      "artworkType": "drawing",
+      "colors": [
+        "neutral"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162291",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_340611",
+      "title": "Fragment of a Tapestry Cartoon: Foot in a Buskin, Drapery, and a Plant",
+      "artist": "Raphael (Raffaello Sanzio or Santi)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811333.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/340611",
+      "artMovement": "renaissance",
+      "artworkType": "drawing",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "nature"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162291",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_340612",
+      "title": "Head of an Apostle Surrounded by a Tongue of Fire and a Nimbus: Fragment of a Cartoon for a Descent of the Holy Spirit",
+      "artist": "Raphael (Raffaello Sanzio or Santi)",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811332.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/340612",
+      "artMovement": "renaissance",
+      "artworkType": "drawing",
+      "colors": [
+        "warm"
+      ],
+      "themes": [
+        "abstract"
+      ],
+      "historicalPeriod": "renaissance",
+      "sourceArtistId": "162291",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335027",
+      "title": "Landscape with Cottage",
+      "artist": "Jacques Callot",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805546.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335027",
+      "artMovement": null,
+      "artworkType": "drawing",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "architecture",
+        "landscape",
+        "nature"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161736",
+      "sourceArtistRole": "Artist"
+    },
+    {
+      "artworkId": "met_335028",
+      "title": "Shepherd in a Landscape",
+      "artist": "Jacques Callot",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805550.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/335028",
+      "artMovement": null,
+      "artworkType": "drawing",
+      "colors": [
+        "warm",
+        "pastel"
+      ],
+      "themes": [
+        "landscape",
+        "nature"
+      ],
+      "historicalPeriod": "baroque",
+      "sourceArtistId": "161736",
+      "sourceArtistRole": "Artist"
+    }
+  ],
+  "candidateCount": 520
+}

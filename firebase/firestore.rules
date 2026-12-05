@@ -1,0 +1,273 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function validAction(action) {
+      return action in ['like', 'dislike', 'save', 'skip'];
+    }
+
+    function validReaction(reaction) {
+      return reaction == null || reaction in ['like', 'dislike'];
+    }
+
+    // The values below mirror docs/02-data-model.md. Keep this list and the
+    // documented vocabulary in sync; taxonomy changes require an explicit
+    // rules review and deploy.
+    function validMovementList(values) {
+      return values is list
+        && values.hasOnly([
+          'impressionism',
+          'post_impressionism',
+          'surrealism',
+          'cubism',
+          'expressionism',
+          'abstract_art',
+          'baroque',
+          'renaissance',
+          'contemporary_art'
+        ]);
+    }
+
+    function validArtworkTypeList(values) {
+      return values is list
+        && values.hasOnly([
+          'painting',
+          'photography',
+          'sculpture',
+          'digital_art',
+          'drawing',
+          'printmaking'
+        ]);
+    }
+
+    function validColorList(values) {
+      return values is list
+        && values.hasOnly(['warm', 'cool', 'pastel', 'dark', 'neutral']);
+    }
+
+    function validThemeList(values) {
+      return values is list
+        && values.hasOnly([
+          'nature',
+          'portrait',
+          'architecture',
+          'landscape',
+          'abstract',
+          'mythology',
+          'everyday_life'
+        ]);
+    }
+
+    function validPeriodList(values) {
+      return values is list
+        && values.hasOnly([
+          'renaissance',
+          'baroque',
+          '19th_century',
+          'modern',
+          'contemporary'
+        ]);
+    }
+
+    function validPreferenceShape(preferences) {
+      return preferences is map
+        && preferences.keys().hasOnly([
+          'movements',
+          'artworkTypes',
+          'colors',
+          'themes',
+          'periods',
+          'version'
+        ])
+        && validMovementList(preferences.movements)
+        && validArtworkTypeList(preferences.artworkTypes)
+        && validColorList(preferences.colors)
+        && validThemeList(preferences.themes)
+        && validPeriodList(preferences.periods)
+        && preferences.version == 1;
+    }
+
+    function emptyPreferences(preferences) {
+      return validPreferenceShape(preferences)
+        && preferences.movements.size() == 0
+        && preferences.artworkTypes.size() == 0
+        && preferences.colors.size() == 0
+        && preferences.themes.size() == 0
+        && preferences.periods.size() == 0;
+    }
+
+    // Optional profile presentation choices. Featured works are explicit and
+    // owner-only; saved artworks are never copied into this field automatically.
+    function validProfileDesign(design) {
+      return design is map
+        && design.keys().hasOnly([
+          'templateId',
+          'accentId',
+          'featuredArtworkIds'
+        ])
+        && design.templateId in [
+          'minimal_gallery',
+          'art_journal',
+          'vintage_museum',
+          'colorful_scrapbook',
+          'modern_curator'
+        ]
+        && design.accentId in ['warm', 'cool', 'pastel', 'dark', 'neutral']
+        && design.featuredArtworkIds is list
+        && design.featuredArtworkIds.size() <= 6;
+    }
+
+    // Users may read and update only their own profile, and only the
+    // fields the client is allowed to control.
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly([
+          'uid',
+          'email',
+          'preferences',
+          'excludedTypes',
+          'schemaVersion',
+          'onboardingCompleted',
+          'createdAt',
+          'updatedAt'
+        ])
+        && request.resource.data.uid == uid
+        && request.resource.data.email is string
+        && request.resource.data.email == request.auth.token.email
+        && emptyPreferences(request.resource.data.preferences)
+        && validArtworkTypeList(request.resource.data.excludedTypes)
+        && request.resource.data.excludedTypes.size() == 0
+        && request.resource.data.schemaVersion == 1
+        && request.resource.data.onboardingCompleted == false
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time;
+
+      allow update: if isOwner(uid)
+        && request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly([
+            'preferences',
+            'excludedTypes',
+            'onboardingCompleted',
+            'profileDesign',
+            'updatedAt'
+          ])
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.email == resource.data.email
+        && request.resource.data.schemaVersion == resource.data.schemaVersion
+        && request.resource.data.createdAt == resource.data.createdAt
+        && validPreferenceShape(request.resource.data.preferences)
+        && validArtworkTypeList(request.resource.data.excludedTypes)
+        && (
+          !request.resource.data.keys().hasAny(['profileDesign'])
+          || validProfileDesign(request.resource.data.profileDesign)
+        )
+        && (
+          !request.resource.data.diff(resource.data).affectedKeys()
+            .hasAny(['onboardingCompleted'])
+          || (
+            request.resource.data.get('onboardingCompleted', false) == true
+            && resource.data.get('onboardingCompleted', false) == false
+          )
+        )
+        && request.resource.data.updatedAt == request.time;
+
+      allow delete: if false;
+
+      // Stateful interactions are scoped to the owner and keyed by artworkId.
+      // A single reaction field makes like/dislike mutually exclusive; saved
+      // is independent. Unsave is an update, never a delete.
+      match /interactions/{artworkId} {
+        allow read: if isOwner(uid);
+
+        allow create: if isOwner(uid)
+          && request.resource.data.keys().hasOnly([
+            'artworkId',
+            'reaction',
+            'saved',
+            'createdAt',
+            'updatedAt'
+          ])
+          && request.resource.data.artworkId == artworkId
+          && exists(/databases/$(database)/documents/artworks/$(artworkId))
+          && validReaction(request.resource.data.reaction)
+          && request.resource.data.saved is bool
+          && request.resource.data.createdAt == request.time
+          && request.resource.data.updatedAt == request.time;
+
+        allow update: if isOwner(uid)
+          && request.resource.data.keys().hasOnly([
+            'artworkId',
+            'reaction',
+            'saved',
+            'createdAt',
+            'updatedAt'
+          ])
+          && request.resource.data.artworkId == resource.data.artworkId
+          && exists(/databases/$(database)/documents/artworks/$(artworkId))
+          && validReaction(request.resource.data.reaction)
+          && request.resource.data.saved is bool
+          && request.resource.data.createdAt == resource.data.createdAt
+          && request.resource.data.updatedAt == request.time;
+
+        allow delete: if false;
+      }
+    }
+
+    // Catalog data is read-only for clients. This includes delivery
+    // imageUrl and sourceImageUrl provenance; Admin SDK and seed/migration
+    // scripts are the only writers.
+    match /artworks/{artworkId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    match /artists/{artistId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    // Only active sponsored campaigns are visible to clients.
+    match /sponsored_content/{campaignId} {
+      allow read: if signedIn() && resource.data.status == 'active';
+      allow write: if false;
+    }
+
+    // Interactions are immutable events except for timestamp refreshes.
+    // The deterministic document ID is mirrored in the interactionId field
+    // so rules can validate it.
+    match /interactions/{interactionId} {
+      allow read: if signedIn()
+        && resource.data.userId == request.auth.uid;
+
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.artworkId is string
+        && request.resource.data.action is string
+        && validAction(request.resource.data.action)
+        && request.resource.data.interactionId == interactionId
+        && request.resource.data.timestamp == request.time;
+
+      allow update: if signedIn()
+        && resource.data.userId == request.auth.uid
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.artworkId == resource.data.artworkId
+        && request.resource.data.action == resource.data.action
+        && request.resource.data.interactionId == interactionId
+        && request.resource.data.timestamp == request.time;
+
+      allow delete: if signedIn()
+        && resource.data.userId == request.auth.uid;
+    }
+  }
+}

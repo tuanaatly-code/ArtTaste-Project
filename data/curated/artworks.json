@@ -1,0 +1,3418 @@
+[
+  {
+    "artworkId": "met_436617",
+    "title": "Portrait of a Bearded Man with a Ruff",
+    "artist": "Frans Hals",
+    "artistId": "artist_frans_hals",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145927.jpg",
+    "description": null,
+    "creationDate": "1625",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "dark",
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436617",
+    "isSponsored": false,
+    "creditLine": "The Jules Bache Collection, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436617",
+    "sourceArtistId": "161974",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436618",
+    "title": "Anna van der Aar (born 1576/77, died after 1626)",
+    "artist": "Frans Hals",
+    "artistId": "artist_frans_hals",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP171420.jpg",
+    "description": null,
+    "creationDate": "1626",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436618",
+    "isSponsored": false,
+    "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436618",
+    "sourceArtistId": "161974",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436619",
+    "title": "Petrus Scriverius (1576–1660)",
+    "artist": "Frans Hals",
+    "artistId": "artist_frans_hals",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP247208.jpg",
+    "description": null,
+    "creationDate": "1626",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436619",
+    "isSponsored": false,
+    "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436619",
+    "sourceArtistId": "161974",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436620",
+    "title": "Paulus Verschuur (1606–1667)",
+    "artist": "Frans Hals",
+    "artistId": "artist_frans_hals",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146480.jpg",
+    "description": null,
+    "creationDate": "1643",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436620",
+    "isSponsored": false,
+    "creditLine": "Gift of Archer M. Huntington, in memory of his father, Collis Potter Huntington, 1926",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436620",
+    "sourceArtistId": "161974",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436621",
+    "title": "Portrait of a Man, Possibly Nicolaes Pietersz Duyst van Voorhout (born about 1600, died 1650)",
+    "artist": "Frans Hals",
+    "artistId": "artist_frans_hals",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP124055.jpg",
+    "description": null,
+    "creationDate": "ca. 1636–38",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436621",
+    "isSponsored": false,
+    "creditLine": "The Jules Bache Collection, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436621",
+    "sourceArtistId": "161974",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437680",
+    "title": "The Bridge at Villeneuve-la-Garenne",
+    "artist": "Alfred Sisley",
+    "artistId": "artist_alfred_sisley",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-041.jpg",
+    "description": null,
+    "creationDate": "1872",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "architecture",
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437680",
+    "isSponsored": false,
+    "creditLine": "Gift of Mr. and Mrs. Henry Ittleson Jr., 1964",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437680",
+    "sourceArtistId": "165111",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437682",
+    "title": "View of Marly-le-Roi from Coeur-Volant",
+    "artist": "Alfred Sisley",
+    "artistId": "artist_alfred_sisley",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP130325.jpg",
+    "description": null,
+    "creationDate": "1876",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437682",
+    "isSponsored": false,
+    "creditLine": "Bequest of Miss Adelaide Milton de Groot (1876-1967), 1967",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437682",
+    "sourceArtistId": "165111",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437683",
+    "title": "Sahurs Meadows in Morning Sun",
+    "artist": "Alfred Sisley",
+    "artistId": "artist_alfred_sisley",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20336-001.jpg",
+    "description": null,
+    "creationDate": "1894",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437683",
+    "isSponsored": false,
+    "creditLine": "Gift of Janice H. Levin, 1991",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437683",
+    "sourceArtistId": "165111",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437684",
+    "title": "The Road from Moret to Saint-Mammès",
+    "artist": "Alfred Sisley",
+    "artistId": "artist_alfred_sisley",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP323408.jpg",
+    "description": null,
+    "creationDate": "1883–85",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "architecture",
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437684",
+    "isSponsored": false,
+    "creditLine": "Bequest of Joan Whitney Payson, 1975",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437684",
+    "sourceArtistId": "165111",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437685",
+    "title": "The Road from Versailles to Louveciennes",
+    "artist": "Alfred Sisley",
+    "artistId": "artist_alfred_sisley",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-22989-001.jpg",
+    "description": null,
+    "creationDate": "probably 1879",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437685",
+    "isSponsored": false,
+    "creditLine": "Gift of Mr. and Mrs. Richard Rodgers, 1964",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437685",
+    "sourceArtistId": "165111",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435871",
+    "title": "Gardanne",
+    "artist": "Paul Cézanne",
+    "artistId": "artist_paul_cezanne",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-047.jpg",
+    "description": null,
+    "creationDate": "1885–86",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435871",
+    "isSponsored": false,
+    "creditLine": "Gift of Dr. and Mrs. Franz H. Hirschland, 1957",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435871",
+    "sourceArtistId": "161761",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435874",
+    "title": "The House with the Cracked Walls",
+    "artist": "Paul Cézanne",
+    "artistId": "artist_paul_cezanne",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1943.jpg",
+    "description": null,
+    "creationDate": "1892–94",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "architecture",
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435874",
+    "isSponsored": false,
+    "creditLine": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1993, Bequest of Walter H. Annenberg, 2002",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435874",
+    "sourceArtistId": "161761",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435875",
+    "title": "Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory",
+    "artist": "Paul Cézanne",
+    "artistId": "artist_paul_cezanne",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP317780.jpg",
+    "description": null,
+    "creationDate": "1891",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435875",
+    "isSponsored": false,
+    "creditLine": "Bequest of Stephen C. Clark, 1960",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435875",
+    "sourceArtistId": "161761",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435876",
+    "title": "Madame Cézanne (Hortense Fiquet, 1850–1922) in a Red Dress",
+    "artist": "Paul Cézanne",
+    "artistId": "artist_paul_cezanne",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP320128.jpg",
+    "description": null,
+    "creationDate": "1888–90",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435876",
+    "isSponsored": false,
+    "creditLine": "The Mr. and Mrs. Henry Ittleson Jr. Purchase Fund, 1962",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435876",
+    "sourceArtistId": "161761",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435877",
+    "title": "Mont Sainte-Victoire and the Viaduct of the Arc River Valley",
+    "artist": "Paul Cézanne",
+    "artistId": "artist_paul_cezanne",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-20099-001.jpg",
+    "description": null,
+    "creationDate": "1882–85",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "architecture",
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435877",
+    "isSponsored": false,
+    "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435877",
+    "sourceArtistId": "161761",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436657",
+    "title": "Benedikt von Hertenstein (born about 1495, died 1522)",
+    "artist": "Hans Holbein the Younger",
+    "artistId": "artist_hans_holbein_the_younger",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP280366.jpg",
+    "description": null,
+    "creationDate": "1517",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436657",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, aided by subscribers, 1906",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436657",
+    "sourceArtistId": "161994",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436658",
+    "title": "Hermann von Wedigh III (died 1560)",
+    "artist": "Hans Holbein the Younger",
+    "artistId": "artist_hans_holbein_the_younger",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP164836.jpg",
+    "description": null,
+    "creationDate": "1532",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "cool",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436658",
+    "isSponsored": false,
+    "creditLine": "Bequest of Edward S. Harkness, 1940",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436658",
+    "sourceArtistId": "161994",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436659",
+    "title": "Derick Berck of Cologne",
+    "artist": "Hans Holbein the Younger",
+    "artistId": "artist_hans_holbein_the_younger",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP280854.jpg",
+    "description": null,
+    "creationDate": "1536",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "cool",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436659",
+    "isSponsored": false,
+    "creditLine": "The Jules Bache Collection, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436659",
+    "sourceArtistId": "161994",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436660",
+    "title": "Portrait of a Man in Royal Livery",
+    "artist": "Hans Holbein the Younger",
+    "artistId": "artist_hans_holbein_the_younger",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP280848.jpg",
+    "description": null,
+    "creationDate": "1532–35",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436660",
+    "isSponsored": false,
+    "creditLine": "Bequest of Mary Stillman Harkness, 1950",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436660",
+    "sourceArtistId": "161994",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436661",
+    "title": "William Roper (1493/94–1578)",
+    "artist": "Hans Holbein the Younger",
+    "artistId": "artist_hans_holbein_the_younger",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP331437.jpg",
+    "description": null,
+    "creationDate": "1535–36",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436661",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1950",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436661",
+    "sourceArtistId": "161994",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_13008",
+    "title": "Henry Irving as Philip II of Spain",
+    "artist": "James McNeill Whistler",
+    "artistId": "artist_james_mcneill_whistler",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/ap55.49.jpg",
+    "description": null,
+    "creationDate": "after 1872",
+    "artMovement": null,
+    "artworkType": "painting",
+    "colors": [
+      "dark",
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/13008",
+    "isSponsored": false,
+    "creditLine": "Gift of George S. Hellman, 1955",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "13008",
+    "sourceArtistId": "162723",
+    "sourceArtistRole": "Former Attribution",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_13209",
+    "title": "Arrangement in Black, No. 3: Sir Henry Irving as Philip II of Spain",
+    "artist": "James McNeill Whistler",
+    "artistId": "artist_james_mcneill_whistler",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/22V_163R4M.jpg",
+    "description": null,
+    "creationDate": "1876, reworked 1885",
+    "artMovement": null,
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/13209",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1910",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "13209",
+    "sourceArtistId": "162723",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_13211",
+    "title": "Arrangement in Flesh Colour and Black: Portrait of Theodore Duret",
+    "artist": "James McNeill Whistler",
+    "artistId": "artist_james_mcneill_whistler",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DT92.jpg",
+    "description": null,
+    "creationDate": "1883",
+    "artMovement": null,
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/13211",
+    "isSponsored": false,
+    "creditLine": "Catharine Lorillard Wolfe Collection, Wolfe Fund, 1913",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "13211",
+    "sourceArtistId": "162723",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_13225",
+    "title": "Edward Guthrie Kennedy",
+    "artist": "James McNeill Whistler",
+    "artistId": "artist_james_mcneill_whistler",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/ap09.222.jpg",
+    "description": null,
+    "creationDate": "1893–95",
+    "artMovement": null,
+    "artworkType": "painting",
+    "colors": [
+      "dark",
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/13225",
+    "isSponsored": false,
+    "creditLine": "Gift of Edward G. Kennedy, 1909",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "13225",
+    "sourceArtistId": "162723",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437406",
+    "title": "Portrait of a Man (\"The Auctioneer\")",
+    "artist": "Rembrandt",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145912.jpg",
+    "description": null,
+    "creationDate": "probably ca. 1658–62",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437406",
+    "isSponsored": false,
+    "creditLine": "Bequest of Benjamin Altman, 1913",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437406",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437408",
+    "title": "Man in a Beret",
+    "artist": "Rembrandt",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146507.jpg",
+    "description": null,
+    "creationDate": null,
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437408",
+    "isSponsored": false,
+    "creditLine": "Gift of Charles S. Payson, 1975",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437408",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437409",
+    "title": "Portrait of a Woman",
+    "artist": "Rembrandt",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146483.jpg",
+    "description": null,
+    "creationDate": null,
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437409",
+    "isSponsored": false,
+    "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437409",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437410",
+    "title": "Portrait of a Man with a Breastplate and Plumed Hat",
+    "artist": "Rembrandt",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146482.jpg",
+    "description": null,
+    "creationDate": null,
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437410",
+    "isSponsored": false,
+    "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437410",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437411",
+    "title": "Man with a Steel Gorget",
+    "artist": "Rembrandt",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP146472.jpg",
+    "description": null,
+    "creationDate": null,
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437411",
+    "isSponsored": false,
+    "creditLine": "Bequest of Benjamin Altman, 1913",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437411",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435750",
+    "title": "Beaulieu: The Bay of Fourmis",
+    "artist": "Eugène Boudin",
+    "artistId": "artist_eugene_boudin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17451-001.jpg",
+    "description": null,
+    "creationDate": "1892",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435750",
+    "isSponsored": false,
+    "creditLine": "Bequest of Jacob Ruppert, 1939",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435750",
+    "sourceArtistId": "161704",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435751",
+    "title": "Village by a River",
+    "artist": "Eugène Boudin",
+    "artistId": "artist_eugene_boudin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-23422-001.jpg",
+    "description": null,
+    "creationDate": "probably 1867",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435751",
+    "isSponsored": false,
+    "creditLine": "Gift of Arthur J. Neumark, 1959",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435751",
+    "sourceArtistId": "161704",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436525",
+    "title": "Bouquet of Flowers in a Vase",
+    "artist": "Vincent van Gogh",
+    "artistId": "artist_vincent_van_gogh",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT7098.jpg",
+    "description": null,
+    "creationDate": "1890",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436525",
+    "isSponsored": false,
+    "creditLine": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1993, Bequest of Walter H. Annenberg, 2002",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436525",
+    "sourceArtistId": "161947",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436526",
+    "title": "First Steps, after Millet",
+    "artist": "Vincent van Gogh",
+    "artistId": "artist_vincent_van_gogh",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP124808.jpg",
+    "description": null,
+    "creationDate": "1890",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436526",
+    "isSponsored": false,
+    "creditLine": "Gift of George N. and Helen M. Richard, 1964",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436526",
+    "sourceArtistId": "161947",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436527",
+    "title": "The Flowering Orchard",
+    "artist": "Vincent van Gogh",
+    "artistId": "artist_vincent_van_gogh",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-045.jpg",
+    "description": null,
+    "creationDate": "1888",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436527",
+    "isSponsored": false,
+    "creditLine": "The Mr. and Mrs. Henry Ittleson Jr. Purchase Fund, 1956",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436527",
+    "sourceArtistId": "161947",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436528",
+    "title": "Irises",
+    "artist": "Vincent van Gogh",
+    "artistId": "artist_vincent_van_gogh",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP346474.jpg",
+    "description": null,
+    "creationDate": "1890",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436528",
+    "isSponsored": false,
+    "creditLine": "Gift of Adele R. Levy, 1958",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436528",
+    "sourceArtistId": "161947",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436529",
+    "title": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
+    "artist": "Vincent van Gogh",
+    "artistId": "artist_vincent_van_gogh",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1396.jpg",
+    "description": null,
+    "creationDate": "1888–89",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436529",
+    "isSponsored": false,
+    "creditLine": "Bequest of Sam A. Lewisohn, 1951",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436529",
+    "sourceArtistId": "161947",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437055",
+    "title": "Portrait of an Old Man",
+    "artist": "Hans Memling",
+    "artistId": "artist_hans_memling",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP336526.jpg",
+    "description": null,
+    "creationDate": "ca. 1475",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437055",
+    "isSponsored": false,
+    "creditLine": "Bequest of Benjamin Altman, 1913",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437055",
+    "sourceArtistId": "162119",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437056",
+    "title": "Tommaso di Folco Portinari (1428–1501); Maria Portinari (Maria Maddalena Baroncelli, born 1456)",
+    "artist": "Hans Memling",
+    "artistId": "artist_hans_memling",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-44362-005.jpg",
+    "description": null,
+    "creationDate": "ca. 1470",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437056",
+    "isSponsored": false,
+    "creditLine": "Bequest of Benjamin Altman, 1913",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437056",
+    "sourceArtistId": "162119",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437059",
+    "title": "Young Woman with a Pink",
+    "artist": "Hans Memling",
+    "artistId": "artist_hans_memling",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-45396-001.jpg",
+    "description": null,
+    "creationDate": "ca. 1485–90",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437059",
+    "isSponsored": false,
+    "creditLine": "The Jules Bache Collection, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437059",
+    "sourceArtistId": "162119",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_459054",
+    "title": "Portrait of a Young Man",
+    "artist": "Hans Memling",
+    "artistId": "artist_hans_memling",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-40423-001.jpg",
+    "description": null,
+    "creationDate": "ca. 1472–75",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/459054",
+    "isSponsored": false,
+    "creditLine": "Robert Lehman Collection, 1975",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "459054",
+    "sourceArtistId": "162119",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_488903",
+    "title": "Jeanne Hébuterne",
+    "artist": "Amedeo Modigliani",
+    "artistId": "artist_amedeo_modigliani",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ma/web-large/DT2180.jpg",
+    "description": null,
+    "creationDate": "1919",
+    "artMovement": null,
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/488903",
+    "isSponsored": false,
+    "creditLine": "Gift of Mr. and Mrs. Nate B. Spingold, 1956",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "488903",
+    "sourceArtistId": "162130",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_488927",
+    "title": "The Italian Woman",
+    "artist": "Amedeo Modigliani",
+    "artistId": "artist_amedeo_modigliani",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ma/web-large/DT1438.jpg",
+    "description": null,
+    "creationDate": "ca. 1918–19",
+    "artMovement": null,
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/488927",
+    "isSponsored": false,
+    "creditLine": "Gift of The Chester Dale Collection, 1956",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "488927",
+    "sourceArtistId": "162130",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_489102",
+    "title": "Girl in a Sailor's Blouse",
+    "artist": "Amedeo Modigliani",
+    "artistId": "artist_amedeo_modigliani",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ma/web-large/CT_2860.jpg",
+    "description": null,
+    "creationDate": "1918",
+    "artMovement": null,
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/489102",
+    "isSponsored": false,
+    "creditLine": "Gift of Charles F. Iklé, 1960",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "489102",
+    "sourceArtistId": "162130",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436252",
+    "title": "James Stuart (1612–1655), Duke of Richmond and Lennox",
+    "artist": "Anthony van Dyck",
+    "artistId": "artist_anthony_van_dyck",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25646-001.jpg",
+    "description": null,
+    "creationDate": "ca. 1633–35",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436252",
+    "isSponsored": false,
+    "creditLine": "Marquand Collection, Gift of Henry G. Marquand, 1889",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436252",
+    "sourceArtistId": "161858",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436253",
+    "title": "Lucas van Uffel (died 1637)",
+    "artist": "Anthony van Dyck",
+    "artistId": "artist_anthony_van_dyck",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-27908-001.jpg",
+    "description": null,
+    "creationDate": "ca. 1622",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436253",
+    "isSponsored": false,
+    "creditLine": "Bequest of Benjamin Altman, 1913",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436253",
+    "sourceArtistId": "161858",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_263608",
+    "title": "Paul Poujaud, Mme. Arthur Fontaine, and Degas",
+    "artist": "Edgar Degas",
+    "artistId": "artist_edgar_degas",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP352702.jpg",
+    "description": null,
+    "creationDate": "1895",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture",
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/263608",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1983",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "263608",
+    "sourceArtistId": "161821",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_284452",
+    "title": "Paule Gobillard, Jeannie Gobillard, Julie Manet, and Geneviève Mallarmé",
+    "artist": "Edgar Degas",
+    "artistId": "artist_edgar_degas",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT4714.jpg",
+    "description": null,
+    "creationDate": "1895",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/284452",
+    "isSponsored": false,
+    "creditLine": "Gift of Paul F. Walter, 2000",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "284452",
+    "sourceArtistId": "161821",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_284453",
+    "title": "Street Scene, La-Queue-en-Brie (Val-de-Marne)",
+    "artist": "Edgar Degas",
+    "artistId": "artist_edgar_degas",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP252161.jpg",
+    "description": null,
+    "creationDate": "ca. 1896",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "everyday_life"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/284453",
+    "isSponsored": false,
+    "creditLine": "Gift of Paul F. Walter, 2000",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "284453",
+    "sourceArtistId": "161821",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_285444",
+    "title": "[Self-Portrait with Christine and Yvonne Lerolle]",
+    "artist": "Edgar Degas",
+    "artistId": "artist_edgar_degas",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP117520.jpg",
+    "description": null,
+    "creationDate": "probably 1895–96",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/285444",
+    "isSponsored": false,
+    "creditLine": "Purchase, The Horace W. Goldsmith Foundation Gift, through Joyce and Robert Menschel and Rogers Fund, 2004",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "285444",
+    "sourceArtistId": "161821",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_294434",
+    "title": "[Self-Portrait with Zoé Closier]",
+    "artist": "Edgar Degas",
+    "artistId": "artist_edgar_degas",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP252163.jpg",
+    "description": null,
+    "creationDate": "probably 1895",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/294434",
+    "isSponsored": false,
+    "creditLine": "Bequest of Robert Shapazian, 2010",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "294434",
+    "sourceArtistId": "161821",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_259596",
+    "title": "Antietam Bridge, On the Sharpsburg and Boonsboro Turnpike, No. 1, September 1862",
+    "artist": "Alexander Gardner",
+    "artistId": "artist_alexander_gardner",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116710.jpg",
+    "description": null,
+    "creationDate": "1862",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/259596",
+    "isSponsored": false,
+    "creditLine": "Purchase, Florance Waterbury Bequest, 1970",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "259596",
+    "sourceArtistId": "165207",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_259597",
+    "title": "Antietam Bridge, On the Sharpsburg and Boonsboro Turnpike, No. 2, September 1862",
+    "artist": "Alexander Gardner",
+    "artistId": "artist_alexander_gardner",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116711.jpg",
+    "description": null,
+    "creationDate": "1862",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/259597",
+    "isSponsored": false,
+    "creditLine": "Purchase, Florance Waterbury Bequest, 1970",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "259597",
+    "sourceArtistId": "165207",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_259598",
+    "title": "Pontoon Bridge, Across the Potomac, at Berlin, Maryland, November 1862",
+    "artist": "Alexander Gardner",
+    "artistId": "artist_alexander_gardner",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116712.jpg",
+    "description": null,
+    "creationDate": "1862",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "architecture",
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/259598",
+    "isSponsored": false,
+    "creditLine": "Purchase, Florance Waterbury Bequest, 1970",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "259598",
+    "sourceArtistId": "165207",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_259600",
+    "title": "Burnside Bridge, Across the Antietam, near Sharpsburg, No. 1, September 1862",
+    "artist": "Alexander Gardner",
+    "artistId": "artist_alexander_gardner",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP116714.jpg",
+    "description": null,
+    "creationDate": "1862",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/259600",
+    "isSponsored": false,
+    "creditLine": "Purchase, Florance Waterbury Bequest, 1970",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "259600",
+    "sourceArtistId": "165207",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_259602",
+    "title": "Pontoon Bridge Across the Potomac, Berlin, October 1862",
+    "artist": "Alexander Gardner",
+    "artistId": "artist_alexander_gardner",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP274811.jpg",
+    "description": null,
+    "creationDate": "1862",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "architecture",
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/259602",
+    "isSponsored": false,
+    "creditLine": "Purchase, Florance Waterbury Bequest, 1970",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "259602",
+    "sourceArtistId": "165207",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_259681",
+    "title": "El Capitan, Yosemite",
+    "artist": "Carleton E. Watkins",
+    "artistId": "artist_carleton_e_watkins",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP142935.jpg",
+    "description": null,
+    "creationDate": "1865–66",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/259681",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1970",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "259681",
+    "sourceArtistId": "54840",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_259683",
+    "title": "Section of the Grizzly Giant with Galen Clark, Mariposa Grove, Yosemite",
+    "artist": "Carleton E. Watkins",
+    "artistId": "artist_carleton_e_watkins",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP303709.jpg",
+    "description": null,
+    "creationDate": "1865–66",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/259683",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1970",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "259683",
+    "sourceArtistId": "54840",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_260314",
+    "title": "Vernal Fall, Yosemite",
+    "artist": "Carleton E. Watkins",
+    "artistId": "artist_carleton_e_watkins",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP303710.jpg",
+    "description": null,
+    "creationDate": "1865–66, printed ca. 1875",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/260314",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1972",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "260314",
+    "sourceArtistId": "54840",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_260315",
+    "title": "Yosemite Falls from Glacier Point",
+    "artist": "Carleton E. Watkins",
+    "artistId": "artist_carleton_e_watkins",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP-15402-002.jpg",
+    "description": null,
+    "creationDate": "1865–66, printed ca. 1875",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/260315",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1972",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "260315",
+    "sourceArtistId": "54840",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_262612",
+    "title": "View on the Columbia, Cascades",
+    "artist": "Carleton E. Watkins",
+    "artistId": "artist_carleton_e_watkins",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT1173.jpg",
+    "description": null,
+    "creationDate": "1867",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/262612",
+    "isSponsored": false,
+    "creditLine": "Warner Communications Inc. Purchase Fund and Harris Brisbane Dick Fund, 1979",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "262612",
+    "sourceArtistId": "54840",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_261937",
+    "title": "Brig on the Water",
+    "artist": "Gustave Le Gray",
+    "artistId": "artist_gustave_le_gray",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP240624.jpg",
+    "description": null,
+    "creationDate": "1856",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "landscape",
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/261937",
+    "isSponsored": false,
+    "creditLine": "Gift of A. Hyatt Mayor, 1976",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "261937",
+    "sourceArtistId": "55136",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_261941",
+    "title": "[The Great Wave, Sète]",
+    "artist": "Gustave Le Gray",
+    "artistId": "artist_gustave_le_gray",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP223650.jpg",
+    "description": null,
+    "creationDate": "1857",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/261941",
+    "isSponsored": false,
+    "creditLine": "Gift of John Goldsmith Phillips, 1976",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "261941",
+    "sourceArtistId": "55136",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_265065",
+    "title": "Tree Study, Forest of Fontainebleau",
+    "artist": "Gustave Le Gray",
+    "artistId": "artist_gustave_le_gray",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT1123.jpg",
+    "description": null,
+    "creationDate": "ca. 1856",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/265065",
+    "isSponsored": false,
+    "creditLine": "Purchase, Joyce and Robert Menschel, The Howard Gilman Foundation, Harrison D. Horblit, Harriette and Noel Levine and Paul F. Walter Gifts and David Hunter McAlpin Fund; and Gift of Mr. and Mrs. Harry H. Lunn Jr., 1987",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "265065",
+    "sourceArtistId": "55136",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_266351",
+    "title": "Portail milieu d'Aubeterre",
+    "artist": "Gustave Le Gray",
+    "artistId": "artist_gustave_le_gray",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT6799.jpg",
+    "description": null,
+    "creationDate": "1851",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/266351",
+    "isSponsored": false,
+    "creditLine": "Edward Pearce Casey Fund, 1991",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "266351",
+    "sourceArtistId": "55136",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_267425",
+    "title": "Mediterranean with Mount Agde",
+    "artist": "Gustave Le Gray",
+    "artistId": "artist_gustave_le_gray",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT4002.jpg",
+    "description": null,
+    "creationDate": "1857",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "landscape",
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/267425",
+    "isSponsored": false,
+    "creditLine": "Purchase, Joseph Pulitzer Bequest, 1996",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "267425",
+    "sourceArtistId": "55136",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_191843",
+    "title": "Honoré de Balzac",
+    "artist": "Auguste Rodin",
+    "artistId": "artist_auguste_rodin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP229757.jpg",
+    "description": null,
+    "creationDate": "1891",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/191843",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1912",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "191843",
+    "sourceArtistId": "162325",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_191850",
+    "title": "The Head of Mrs. Russell",
+    "artist": "Auguste Rodin",
+    "artistId": "artist_auguste_rodin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-13617-016.jpg",
+    "description": null,
+    "creationDate": "modeled ca. 1890, cast before 1912",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "dark",
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/191850",
+    "isSponsored": false,
+    "creditLine": "Gift of Auguste Rodin, 1912",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "191850",
+    "sourceArtistId": "162325",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_191851",
+    "title": "Gwen John (Study for a Muse)",
+    "artist": "Auguste Rodin",
+    "artistId": "artist_auguste_rodin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/11997.jpg",
+    "description": null,
+    "creationDate": "modeled probably ca. 1904",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/191851",
+    "isSponsored": false,
+    "creditLine": "Gift of Auguste Rodin, 1912",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "191851",
+    "sourceArtistId": "162325",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_204668",
+    "title": "Victor Hugo",
+    "artist": "Auguste Rodin",
+    "artistId": "artist_auguste_rodin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/186503.jpg",
+    "description": null,
+    "creationDate": "first modeled 1883",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/204668",
+    "isSponsored": false,
+    "creditLine": "Gift of Virginia Pratt Thayer, Sally Pratt Jackson, Phyllis Pratt Nitz, Edwin H. Baker Pratt and John T. Pratt Jr., 1966",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "204668",
+    "sourceArtistId": "162325",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_207488",
+    "title": "Small Torso of Iris",
+    "artist": "Auguste Rodin",
+    "artistId": "artist_auguste_rodin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/ES2737.jpg",
+    "description": null,
+    "creationDate": "modeled probably ca. 1906–9, cast ca. 1970",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "mythology"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/207488",
+    "isSponsored": false,
+    "creditLine": "Gift of Iris and B. Gerald Cantor Foundation, 1984",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "207488",
+    "sourceArtistId": "162325",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_12008",
+    "title": "Jules Bastien-Lepage",
+    "artist": "Augustus Saint-Gaudens",
+    "artistId": "artist_augustus_saint_gaudens",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DP169677.jpg",
+    "description": null,
+    "creationDate": "1880, cast 1910",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/12008",
+    "isSponsored": false,
+    "creditLine": "Gift by subscription through the Saint-Gaudens Memorial Committee, 1912",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "12008",
+    "sourceArtistId": "162366",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_12013",
+    "title": "Bessie Springs Smith White (Mrs. Stanford White)",
+    "artist": "Augustus Saint-Gaudens",
+    "artistId": "artist_augustus_saint_gaudens",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DP169691.jpg",
+    "description": null,
+    "creationDate": "1884, carved by 1888",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/12013",
+    "isSponsored": false,
+    "creditLine": "Gift of Erving Wolf Foundation, in memory of Diane R. Wolf, 1976",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "12013",
+    "sourceArtistId": "162366",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_12016",
+    "title": "Robert Louis Stevenson",
+    "artist": "Augustus Saint-Gaudens",
+    "artistId": "artist_augustus_saint_gaudens",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DP169673.jpg",
+    "description": null,
+    "creationDate": "1887–88; cast 1910",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/12016",
+    "isSponsored": false,
+    "creditLine": "Gift by subscription through the Saint-Gaudens Memorial Committee, 1912",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "12016",
+    "sourceArtistId": "162366",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_12018",
+    "title": "Samuel Gray Ward",
+    "artist": "Augustus Saint-Gaudens",
+    "artistId": "artist_augustus_saint_gaudens",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/DT11597.jpg",
+    "description": null,
+    "creationDate": "1881, cast 1908",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/12018",
+    "isSponsored": false,
+    "creditLine": "Gift of Mrs. Augustus Saint-Gaudens, 1912",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "12018",
+    "sourceArtistId": "162366",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_205721",
+    "title": "Napoléon III (1808–1873), Emperor of the French",
+    "artist": "Jean-Baptiste Carpeaux",
+    "artistId": "artist_jean_baptiste_carpeaux",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP225836.jpg",
+    "description": null,
+    "creationDate": "1873",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/205721",
+    "isSponsored": false,
+    "creditLine": "Purchase, Anne and George Blumenthal Fund, Munsey and Fletcher Funds, funds from various donors, Agnes Shewan Rizzo Bequest and Mrs. Peter Oliver Gift, 1974",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "205721",
+    "sourceArtistId": "163344",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_239479",
+    "title": "Madame Defly (1785–1875)",
+    "artist": "Jean-Baptiste Carpeaux",
+    "artistId": "artist_jean_baptiste_carpeaux",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP311990.jpg",
+    "description": null,
+    "creationDate": "1863",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/239479",
+    "isSponsored": false,
+    "creditLine": "Purchase, Stephen K. Scher Gift, 2013",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "239479",
+    "sourceArtistId": "163344",
+    "sourceArtistRole": "Maker",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_892699",
+    "title": "Alexandre Dumas fils",
+    "artist": "Jean-Baptiste Carpeaux",
+    "artistId": "artist_jean_baptiste_carpeaux",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-36659-001.jpg",
+    "description": null,
+    "creationDate": "modeled in 1873, cast before 1875, probably in 1873",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/892699",
+    "isSponsored": false,
+    "creditLine": "Purchase, The Isaacson-Draper Fund and Iris and B. Gerald Cantor Foundation and The Ford Foundation Gifts, 2023",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "892699",
+    "sourceArtistId": "163344",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_204563",
+    "title": "Lady holding a bunch of flowers to her breast",
+    "artist": "Andrea del Verrocchio",
+    "artistId": "artist_andrea_del_verrocchio",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/ES7404.jpg",
+    "description": null,
+    "creationDate": "probably late 19th century",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait",
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/204563",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1965",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "204563",
+    "sourceArtistId": "162637",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_211504",
+    "title": "Venus Italica",
+    "artist": "Antonio Canova",
+    "artistId": "artist_antonio_canova",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP108443.jpg",
+    "description": null,
+    "creationDate": "probably ca. 1822–23, variant of marble first executed 1810",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "mythology"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/211504",
+    "isSponsored": false,
+    "creditLine": "Bequest of Lillian Rojtman Berkman, 2001",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "211504",
+    "sourceArtistId": "161742",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_200564",
+    "title": "Madame de Pompadour (1721–1764)",
+    "artist": "Jean-Baptiste Pigalle",
+    "artistId": "artist_jean_baptiste_pigalle",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP221962.jpg",
+    "description": null,
+    "creationDate": "1748–51",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/200564",
+    "isSponsored": false,
+    "creditLine": "The Jules Bache Collection, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "200564",
+    "sourceArtistId": "34065",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_334627",
+    "title": "St. Jerome Reading",
+    "artist": "Rembrandt (Rembrandt van Rijn)",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814405.jpg",
+    "description": null,
+    "creationDate": "1634",
+    "artMovement": "baroque",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/334627",
+    "isSponsored": false,
+    "creditLine": "Gift of Marietta Morchand, 1994",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "334627",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_343138",
+    "title": "Saint Francis beneath a Tree, Praying",
+    "artist": "Rembrandt (Rembrandt van Rijn)",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814894.jpg",
+    "description": null,
+    "creationDate": "1657",
+    "artMovement": "baroque",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/343138",
+    "isSponsored": false,
+    "creditLine": "Gift of Felix M. Warburg and his family, 1941",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "343138",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_354632",
+    "title": "St. Jerome beside a Pollard Willow",
+    "artist": "Rembrandt (Rembrandt van Rijn)",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814724.jpg",
+    "description": null,
+    "creationDate": "1648",
+    "artMovement": "baroque",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/354632",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1919",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "354632",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_354633",
+    "title": "The Three Trees",
+    "artist": "Rembrandt (Rembrandt van Rijn)",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814596.jpg",
+    "description": null,
+    "creationDate": "1643",
+    "artMovement": "baroque",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "landscape",
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/354633",
+    "isSponsored": false,
+    "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "354633",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_354634",
+    "title": "Cottages and Farm Buildings with a Man Sketching",
+    "artist": "Rembrandt (Rembrandt van Rijn)",
+    "artistId": "artist_rembrandt",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814597.jpg",
+    "description": null,
+    "creationDate": "ca. 1645",
+    "artMovement": "baroque",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "architecture",
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/354634",
+    "isSponsored": false,
+    "creditLine": "Gift of Walter C. Baker, 1962",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "354634",
+    "sourceArtistId": "162297",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_363667",
+    "title": "Portrait of Paris von Gütersloh",
+    "artist": "Egon Schiele",
+    "artistId": "artist_egon_schiele",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP275006.jpg",
+    "description": null,
+    "creationDate": "1918",
+    "artMovement": "expressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/363667",
+    "isSponsored": false,
+    "creditLine": "Bequest of Scofield Thayer, 1982",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "363667",
+    "sourceArtistId": "162394",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_363669",
+    "title": "Portrait of Arthur Roessler",
+    "artist": "Egon Schiele",
+    "artistId": "artist_egon_schiele",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP275008.jpg",
+    "description": null,
+    "creationDate": "1914",
+    "artMovement": "expressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/363669",
+    "isSponsored": false,
+    "creditLine": "Bequest of Scofield Thayer, 1982",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "363669",
+    "sourceArtistId": "162394",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_363670",
+    "title": "Portrait of Franz Hauer",
+    "artist": "Egon Schiele",
+    "artistId": "artist_egon_schiele",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP275009.jpg",
+    "description": null,
+    "creationDate": "1914",
+    "artMovement": "expressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "pastel"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/363670",
+    "isSponsored": false,
+    "creditLine": "Bequest of Scofield Thayer, 1982",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "363670",
+    "sourceArtistId": "162394",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_363671",
+    "title": "Self-Portrait",
+    "artist": "Egon Schiele",
+    "artistId": "artist_egon_schiele",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP842128.jpg",
+    "description": null,
+    "creationDate": "1914",
+    "artMovement": "expressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "pastel"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/363671",
+    "isSponsored": false,
+    "creditLine": "Bequest of Scofield Thayer, 1982",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "363671",
+    "sourceArtistId": "162394",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_363672",
+    "title": "Portrait of a Man",
+    "artist": "Egon Schiele",
+    "artistId": "artist_egon_schiele",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP842129.jpg",
+    "description": null,
+    "creationDate": "1914",
+    "artMovement": "expressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/363672",
+    "isSponsored": false,
+    "creditLine": "Bequest of Scofield Thayer, 1982",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "363672",
+    "sourceArtistId": "162394",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_358712",
+    "title": "The Maid at the Market",
+    "artist": "Camille Pissarro",
+    "artistId": "artist_camille_pissarro",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP821698.jpg",
+    "description": null,
+    "creationDate": "1888",
+    "artMovement": "impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "everyday_life"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/358712",
+    "isSponsored": false,
+    "creditLine": "Gift of an Anonymous Donor, 1917",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "358712",
+    "sourceArtistId": "162257",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_358713",
+    "title": "Chestnut Vendor, St. Martin's Market, Pontoise",
+    "artist": "Camille Pissarro",
+    "artistId": "artist_camille_pissarro",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP821711.jpg",
+    "description": null,
+    "creationDate": "1881",
+    "artMovement": "impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "everyday_life",
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/358713",
+    "isSponsored": false,
+    "creditLine": "Gift of W. L. Andrews, 1917",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "358713",
+    "sourceArtistId": "162257",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_358714",
+    "title": "The Cabbage Field",
+    "artist": "Camille Pissarro",
+    "artistId": "artist_camille_pissarro",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP821715.jpg",
+    "description": null,
+    "creationDate": "ca. 1880",
+    "artMovement": "impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/358714",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1977",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "358714",
+    "sourceArtistId": "162257",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_358715",
+    "title": "Wooded Landscape at L'Hermitage, Pontoise",
+    "artist": "Camille Pissarro",
+    "artistId": "artist_camille_pissarro",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP108213.jpg",
+    "description": null,
+    "creationDate": "1879",
+    "artMovement": "impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "landscape",
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/358715",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1921",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "358715",
+    "sourceArtistId": "162257",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_358716",
+    "title": "The Cottage",
+    "artist": "Camille Pissarro",
+    "artistId": "artist_camille_pissarro",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP821709.jpg",
+    "description": null,
+    "creationDate": "1879",
+    "artMovement": "impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/358716",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1981",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "358716",
+    "sourceArtistId": "162257",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_337821",
+    "title": "Bretonnes à la Barrière, from the \"Volpini Suite: Dessins lithographiques\"",
+    "artist": "Paul Gauguin",
+    "artistId": "artist_paul_gauguin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DR317.jpg",
+    "description": null,
+    "creationDate": "1889",
+    "artMovement": "post_impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/337821",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1922",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "337821",
+    "sourceArtistId": "161924",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_337825",
+    "title": "The Joys of Brittany, from the \"Volpini Suite: Dessins lithographiques\"",
+    "artist": "Paul Gauguin",
+    "artistId": "artist_paul_gauguin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DR502.jpg",
+    "description": null,
+    "creationDate": "1889",
+    "artMovement": "post_impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/337825",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1922",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "337825",
+    "sourceArtistId": "161924",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_337826",
+    "title": "Washerwomen, from the \"Volpini Suite: Dessins lithographiques\"",
+    "artist": "Paul Gauguin",
+    "artistId": "artist_paul_gauguin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DR350.jpg",
+    "description": null,
+    "creationDate": "1889",
+    "artMovement": "post_impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/337826",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1922",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "337826",
+    "sourceArtistId": "161924",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_337827",
+    "title": "(\"Leda\") Design for a Plate: Shame on Those Who Evil Think (Honi Soit Qui Mal y Pense) ; cover illustration for the \"Volpini Suite\" entitled Lithographic Drawings (Dessins lithographiques)",
+    "artist": "Paul Gauguin",
+    "artistId": "artist_paul_gauguin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DT224098.jpg",
+    "description": null,
+    "creationDate": "1889",
+    "artMovement": "post_impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/337827",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1922",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "337827",
+    "sourceArtistId": "161924",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_337831",
+    "title": "Martinique Pastorals, from the \"Volpini Suite: Dessins lithographiques\"",
+    "artist": "Paul Gauguin",
+    "artistId": "artist_paul_gauguin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DR320.jpg",
+    "description": null,
+    "creationDate": "1889",
+    "artMovement": "post_impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/337831",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1922",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "337831",
+    "sourceArtistId": "161924",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335426",
+    "title": "Head of an Apostle",
+    "artist": "Anthony van Dyck",
+    "artistId": "artist_anthony_van_dyck",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP802089.jpg",
+    "description": null,
+    "creationDate": "early 17th century",
+    "artMovement": "baroque",
+    "artworkType": "drawing",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335426",
+    "isSponsored": false,
+    "creditLine": "Gift of Mr. and Mrs. Janos Scholz, 1952",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335426",
+    "sourceArtistId": "161858",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335445",
+    "title": "Sheet of Studies of Heads",
+    "artist": "Anthony van Dyck",
+    "artistId": "artist_anthony_van_dyck",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP802100.jpg",
+    "description": null,
+    "creationDate": "1615–41",
+    "artMovement": "baroque",
+    "artworkType": "drawing",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335445",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1964",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335445",
+    "sourceArtistId": "161858",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335447",
+    "title": "A Group a Trees",
+    "artist": "Anthony van Dyck",
+    "artistId": "artist_anthony_van_dyck",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP802097.jpg",
+    "description": null,
+    "creationDate": "early 17th century",
+    "artMovement": "baroque",
+    "artworkType": "drawing",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335447",
+    "isSponsored": false,
+    "creditLine": "Bequest of Walter C. Baker, 1971",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335447",
+    "sourceArtistId": "161858",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_340933",
+    "title": "Design for a Fountain with Rivergods and Nymphs",
+    "artist": "Giorgio Vasari",
+    "artistId": "artist_giorgio_vasari",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP801597.jpg",
+    "description": null,
+    "creationDate": "1511–74",
+    "artMovement": "renaissance",
+    "artworkType": "drawing",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "mythology"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/340933",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "340933",
+    "sourceArtistId": "162607",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_340934",
+    "title": "Design for a Fountain with River Gods and Nymphs",
+    "artist": "Giorgio Vasari",
+    "artistId": "artist_giorgio_vasari",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP860364.jpg",
+    "description": null,
+    "creationDate": "1511–74",
+    "artMovement": "renaissance",
+    "artworkType": "drawing",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "mythology"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/340934",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "340934",
+    "sourceArtistId": "162607",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_345837",
+    "title": "Design for the Ceiling Decoration in Vasari's House in Arezzo",
+    "artist": "Giorgio Vasari",
+    "artistId": "artist_giorgio_vasari",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP812211.jpg",
+    "description": null,
+    "creationDate": "1531–74",
+    "artMovement": "renaissance",
+    "artworkType": "drawing",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/345837",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1952",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "345837",
+    "sourceArtistId": "162607",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_13260",
+    "title": "Man with Walking Stick (from Sketchbook)",
+    "artist": "James McNeill Whistler",
+    "artistId": "artist_james_mcneill_whistler",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ad/web-large/193274.jpg",
+    "description": null,
+    "creationDate": "1854–55",
+    "artMovement": null,
+    "artworkType": "drawing",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/13260",
+    "isSponsored": false,
+    "creditLine": "Gift of Margaret C. Buell, Helen L. King, and Sybil A. Walk, 1970",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "13260",
+    "sourceArtistId": "162723",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335611",
+    "title": "Dutch Fishing Boats; verso: Sketches of Boats",
+    "artist": "Johan Barthold Jongkind",
+    "artistId": "artist_johan_barthold_jongkind",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800439.jpg",
+    "description": null,
+    "creationDate": "1870",
+    "artMovement": "impressionism",
+    "artworkType": "drawing",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335611",
+    "isSponsored": false,
+    "creditLine": "Mr. and Mrs. Isaac D. Fletcher Collection, Bequest of Isaac D. Fletcher, 1917",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335611",
+    "sourceArtistId": "164779",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335614",
+    "title": "Road near La Côte-Saint-André",
+    "artist": "Johan Barthold Jongkind",
+    "artistId": "artist_johan_barthold_jongkind",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800438.jpg",
+    "description": null,
+    "creationDate": "1885",
+    "artMovement": "impressionism",
+    "artworkType": "drawing",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "landscape",
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335614",
+    "isSponsored": false,
+    "creditLine": "Mr and Mrs Isaac D. Fletcher Collection, Bequest of Isaac D. Fletcher, 1917",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335614",
+    "sourceArtistId": "164779",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335617",
+    "title": "Wind Mill at Antwerp",
+    "artist": "Johan Barthold Jongkind",
+    "artistId": "artist_johan_barthold_jongkind",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800437.jpg",
+    "description": null,
+    "creationDate": "1866",
+    "artMovement": "impressionism",
+    "artworkType": "drawing",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335617",
+    "isSponsored": false,
+    "creditLine": "Bequest of Miss Adelaide Milton de Groot, 1967",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335617",
+    "sourceArtistId": "164779",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335621",
+    "title": "Landscape",
+    "artist": "Johan Barthold Jongkind",
+    "artistId": "artist_johan_barthold_jongkind",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800938.jpg",
+    "description": null,
+    "creationDate": "1877",
+    "artMovement": "impressionism",
+    "artworkType": "drawing",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "landscape",
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335621",
+    "isSponsored": false,
+    "creditLine": "Bequest of Miss Adelaide Milton de Groot (1876-1967), 1967",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335621",
+    "sourceArtistId": "164779",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_334652",
+    "title": "Embroidery; The Artist's Mother",
+    "artist": "Georges Seurat",
+    "artistId": "artist_georges_seurat",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP808124.jpg",
+    "description": null,
+    "creationDate": "1882–83",
+    "artMovement": "post_impressionism",
+    "artworkType": "drawing",
+    "colors": [
+      "dark",
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/334652",
+    "isSponsored": false,
+    "creditLine": "Purchase, Joseph Pulitzer Bequest, 1951; acquired from The Museum of Modern Art, Lillie P. Bliss Collection",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "334652",
+    "sourceArtistId": "162405",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_337676",
+    "title": "Landscape with Houses",
+    "artist": "Georges Seurat",
+    "artistId": "artist_georges_seurat",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/1972.118.234.jpg",
+    "description": null,
+    "creationDate": "1881–82",
+    "artMovement": "post_impressionism",
+    "artworkType": "drawing",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture",
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/337676",
+    "isSponsored": false,
+    "creditLine": "Bequest of Walter C. Baker, 1971",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "337676",
+    "sourceArtistId": "162405",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_339750",
+    "title": "House at Dusk (La Cité)",
+    "artist": "Georges Seurat",
+    "artistId": "artist_georges_seurat",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP808125.jpg",
+    "description": null,
+    "creationDate": "1881–82",
+    "artMovement": "post_impressionism",
+    "artworkType": "drawing",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/339750",
+    "isSponsored": false,
+    "creditLine": "Purchase, Joseph Pulitzer Bequest, 1951; acquired from The Museum of Modern Art, Lillie P. Bliss Collection",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "339750",
+    "sourceArtistId": "162405",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_339760",
+    "title": "Courbevoie: Factories by Moonlight",
+    "artist": "Georges Seurat",
+    "artistId": "artist_georges_seurat",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP808126.jpg",
+    "description": null,
+    "creationDate": "1882–83",
+    "artMovement": "post_impressionism",
+    "artworkType": "drawing",
+    "colors": [
+      "dark",
+      "neutral"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/339760",
+    "isSponsored": false,
+    "creditLine": "Gift of Alexander and Gregoire Tarnopol, 1976",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "339760",
+    "sourceArtistId": "162405",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_340580",
+    "title": "Judgment of Paris, after Raphael",
+    "artist": "Raphael (Raffaello Sanzio or Santi)",
+    "artistId": "artist_raphael_raffaello_sanzio_or_santi",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811339.jpg",
+    "description": null,
+    "creationDate": "1520–1600",
+    "artMovement": "renaissance",
+    "artworkType": "drawing",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/340580",
+    "isSponsored": false,
+    "creditLine": "Gift of Cephas G. Thompson, 1887",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "340580",
+    "sourceArtistId": "162291",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_340611",
+    "title": "Fragment of a Tapestry Cartoon: Foot in a Buskin, Drapery, and a Plant",
+    "artist": "Raphael (Raffaello Sanzio or Santi)",
+    "artistId": "artist_raphael_raffaello_sanzio_or_santi",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811333.jpg",
+    "description": null,
+    "creationDate": "1500–50",
+    "artMovement": "renaissance",
+    "artworkType": "drawing",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/340611",
+    "isSponsored": false,
+    "creditLine": "Gift of John W. Lisle, in memory of his father, Joseph William Lisle, 1922",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "340611",
+    "sourceArtistId": "162291",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_340612",
+    "title": "Head of an Apostle Surrounded by a Tongue of Fire and a Nimbus: Fragment of a Cartoon for a Descent of the Holy Spirit",
+    "artist": "Raphael (Raffaello Sanzio or Santi)",
+    "artistId": "artist_raphael_raffaello_sanzio_or_santi",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811332.jpg",
+    "description": null,
+    "creationDate": "1500–50",
+    "artMovement": "renaissance",
+    "artworkType": "drawing",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "abstract"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/340612",
+    "isSponsored": false,
+    "creditLine": "Gift of John W. Lisle, in memory of his father, Joseph William Lisle, 1922",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "340612",
+    "sourceArtistId": "162291",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335027",
+    "title": "Landscape with Cottage",
+    "artist": "Jacques Callot",
+    "artistId": "artist_jacques_callot",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805546.jpg",
+    "description": null,
+    "creationDate": "early 17th century",
+    "artMovement": null,
+    "artworkType": "drawing",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "architecture",
+      "landscape",
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335027",
+    "isSponsored": false,
+    "creditLine": "Gift of Mrs. John H. Wright, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335027",
+    "sourceArtistId": "161736",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335028",
+    "title": "Shepherd in a Landscape",
+    "artist": "Jacques Callot",
+    "artistId": "artist_jacques_callot",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805550.jpg",
+    "description": null,
+    "creationDate": "early 17th century",
+    "artMovement": null,
+    "artworkType": "drawing",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "landscape",
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335028",
+    "isSponsored": false,
+    "creditLine": "Gift of Mrs. John H. Wright, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335028",
+    "sourceArtistId": "161736",
+    "sourceArtistRole": "Artist",
+    "metadataSource": "Met Open Access CSV + Object API"
+  }
+]

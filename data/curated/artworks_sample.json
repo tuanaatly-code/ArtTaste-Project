@@ -1,0 +1,550 @@
+[
+  {
+    "artworkId": "met_436617",
+    "title": "Portrait of a Bearded Man with a Ruff",
+    "artist": "Frans Hals",
+    "artistId": "artist_frans_hals",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP145927.jpg",
+    "description": null,
+    "creationDate": "1625",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "dark",
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436617",
+    "isSponsored": false,
+    "creditLine": "The Jules Bache Collection, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436617",
+    "sourceArtistId": "161974",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437680",
+    "title": "The Bridge at Villeneuve-la-Garenne",
+    "artist": "Alfred Sisley",
+    "artistId": "artist_alfred_sisley",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-041.jpg",
+    "description": null,
+    "creationDate": "1872",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "architecture",
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437680",
+    "isSponsored": false,
+    "creditLine": "Gift of Mr. and Mrs. Henry Ittleson Jr., 1964",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437680",
+    "sourceArtistId": "165111",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435871",
+    "title": "Gardanne",
+    "artist": "Paul Cézanne",
+    "artistId": "artist_paul_cezanne",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-047.jpg",
+    "description": null,
+    "creationDate": "1885–86",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435871",
+    "isSponsored": false,
+    "creditLine": "Gift of Dr. and Mrs. Franz H. Hirschland, 1957",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435871",
+    "sourceArtistId": "161761",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435644",
+    "title": "Madonna and Child",
+    "artist": "Giovanni Bellini",
+    "artistId": "artist_giovanni_bellini",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT301874.jpg",
+    "description": null,
+    "creationDate": "ca. 1510",
+    "artMovement": "renaissance",
+    "artworkType": "painting",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435644",
+    "isSponsored": false,
+    "creditLine": "The Jules Bache Collection, 1949",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435644",
+    "sourceArtistId": "161668",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_436618",
+    "title": "Anna van der Aar (born 1576/77, died after 1626)",
+    "artist": "Frans Hals",
+    "artistId": "artist_frans_hals",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP171420.jpg",
+    "description": null,
+    "creationDate": "1626",
+    "artMovement": "baroque",
+    "artworkType": "painting",
+    "colors": [
+      "warm",
+      "dark"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/436618",
+    "isSponsored": false,
+    "creditLine": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "436618",
+    "sourceArtistId": "161974",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_437682",
+    "title": "View of Marly-le-Roi from Coeur-Volant",
+    "artist": "Alfred Sisley",
+    "artistId": "artist_alfred_sisley",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DP130325.jpg",
+    "description": null,
+    "creationDate": "1876",
+    "artMovement": "impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437682",
+    "isSponsored": false,
+    "creditLine": "Bequest of Miss Adelaide Milton de Groot (1876-1967), 1967",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "437682",
+    "sourceArtistId": "165111",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_435874",
+    "title": "The House with the Cracked Walls",
+    "artist": "Paul Cézanne",
+    "artistId": "artist_paul_cezanne",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1943.jpg",
+    "description": null,
+    "creationDate": "1892–94",
+    "artMovement": "post_impressionism",
+    "artworkType": "painting",
+    "colors": [
+      "cool"
+    ],
+    "themes": [
+      "architecture",
+      "landscape"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/435874",
+    "isSponsored": false,
+    "creditLine": "The Walter H. and Leonore Annenberg Collection, Gift of Walter H. and Leonore Annenberg, 1993, Bequest of Walter H. Annenberg, 2002",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "435874",
+    "sourceArtistId": "161761",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_263608",
+    "title": "Paul Poujaud, Mme. Arthur Fontaine, and Degas",
+    "artist": "Edgar Degas",
+    "artistId": "artist_edgar_degas",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP352702.jpg",
+    "description": null,
+    "creationDate": "1895",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "architecture",
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/263608",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1983",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "263608",
+    "sourceArtistId": "161821",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_260359",
+    "title": "[Ceylonese Group by a Tree]",
+    "artist": "Julia Margaret Cameron",
+    "artistId": "artist_julia_margaret_cameron",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DP295243.jpg",
+    "description": null,
+    "creationDate": "1878",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/260359",
+    "isSponsored": false,
+    "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1972",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "260359",
+    "sourceArtistId": "54935",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_284452",
+    "title": "Paule Gobillard, Jeannie Gobillard, Julie Manet, and Geneviève Mallarmé",
+    "artist": "Edgar Degas",
+    "artistId": "artist_edgar_degas",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/ph/web-large/DT4714.jpg",
+    "description": null,
+    "creationDate": "1895",
+    "artMovement": null,
+    "artworkType": "photography",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/284452",
+    "isSponsored": false,
+    "creditLine": "Gift of Paul F. Walter, 2000",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "284452",
+    "sourceArtistId": "161821",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_191843",
+    "title": "Honoré de Balzac",
+    "artist": "Auguste Rodin",
+    "artistId": "artist_auguste_rodin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP229757.jpg",
+    "description": null,
+    "creationDate": "1891",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/191843",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1912",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "191843",
+    "sourceArtistId": "162325",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_191850",
+    "title": "The Head of Mrs. Russell",
+    "artist": "Auguste Rodin",
+    "artistId": "artist_auguste_rodin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP-13617-016.jpg",
+    "description": null,
+    "creationDate": "modeled ca. 1890, cast before 1912",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "dark",
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/191850",
+    "isSponsored": false,
+    "creditLine": "Gift of Auguste Rodin, 1912",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "191850",
+    "sourceArtistId": "162325",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_205721",
+    "title": "Napoléon III (1808–1873), Emperor of the French",
+    "artist": "Jean-Baptiste Carpeaux",
+    "artistId": "artist_jean_baptiste_carpeaux",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/es/web-large/DP225836.jpg",
+    "description": null,
+    "creationDate": "1873",
+    "artMovement": null,
+    "artworkType": "sculpture",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/205721",
+    "isSponsored": false,
+    "creditLine": "Purchase, Anne and George Blumenthal Fund, Munsey and Fletcher Funds, funds from various donors, Agnes Shewan Rizzo Bequest and Mrs. Peter Oliver Gift, 1974",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "205721",
+    "sourceArtistId": "163344",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_334627",
+    "title": "St. Jerome Reading",
+    "artist": "Rembrandt (Rembrandt van Rijn)",
+    "artistId": "artist_rembrandt_rembrandt_van_rijn",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814405.jpg",
+    "description": null,
+    "creationDate": "1634",
+    "artMovement": "baroque",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/334627",
+    "isSponsored": false,
+    "creditLine": "Gift of Marietta Morchand, 1994",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "334627",
+    "sourceArtistId": "162297",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_360179",
+    "title": "The Riding School",
+    "artist": "Franz Marc",
+    "artistId": "artist_franz_marc",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP825310.jpg",
+    "description": null,
+    "creationDate": "1913",
+    "artMovement": "expressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "modern",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/360179",
+    "isSponsored": false,
+    "creditLine": "Bequest of Scofield Thayer, 1984",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "360179",
+    "sourceArtistId": "90377",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_336387",
+    "title": "Landscape (Tree-trunks near a River)",
+    "artist": "Berthe Morisot",
+    "artistId": "artist_berthe_morisot",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884480.jpg",
+    "description": null,
+    "creationDate": "1888",
+    "artMovement": "impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "nature"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/336387",
+    "isSponsored": false,
+    "creditLine": "Purchase, Rogers Fund and Jacob H. Schiff Bequest, 1922",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "336387",
+    "sourceArtistId": "162143",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_333995",
+    "title": "Aristide Bruant, at His Cabaret",
+    "artist": "Henri de Toulouse-Lautrec",
+    "artistId": "artist_henri_de_toulouse_lautrec",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP371473.jpg",
+    "description": null,
+    "creationDate": "1893",
+    "artMovement": "post_impressionism",
+    "artworkType": "printmaking",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "portrait"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/333995",
+    "isSponsored": false,
+    "creditLine": "Harris Brisbane Dick Fund, 1932",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "333995",
+    "sourceArtistId": "162561",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_335240",
+    "title": "Bacchanal",
+    "artist": "Nicolas Poussin",
+    "artistId": "artist_nicolas_poussin",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP807962.jpg",
+    "description": null,
+    "creationDate": "ca. 1635–36",
+    "artMovement": "baroque",
+    "artworkType": "drawing",
+    "colors": [
+      "warm"
+    ],
+    "themes": [
+      "mythology"
+    ],
+    "historicalPeriod": "baroque",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/335240",
+    "isSponsored": false,
+    "creditLine": "Purchase, David T. Schiff Gift, 1998",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "335240",
+    "sourceArtistId": "162270",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_337067",
+    "title": "Two Satyrs in a Landscape",
+    "artist": "Titian (Tiziano Vecellio)",
+    "artistId": "artist_titian_tiziano_vecellio",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811857.jpg",
+    "description": null,
+    "creationDate": "ca. 1505–10",
+    "artMovement": "renaissance",
+    "artworkType": "drawing",
+    "colors": [
+      "warm",
+      "pastel"
+    ],
+    "themes": [
+      "mythology"
+    ],
+    "historicalPeriod": "renaissance",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/337067",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1999",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "337067",
+    "sourceArtistId": "162552",
+    "metadataSource": "Met Open Access CSV + Object API"
+  },
+  {
+    "artworkId": "met_334224",
+    "title": "Scene in a Tavern at Civita Vecchia",
+    "artist": "Jean-Baptiste Carpeaux",
+    "artistId": "artist_jean_baptiste_carpeaux",
+    "imageUrl": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805558.jpg",
+    "description": null,
+    "creationDate": "1858",
+    "artMovement": null,
+    "artworkType": "drawing",
+    "colors": [
+      "neutral"
+    ],
+    "themes": [
+      "everyday_life"
+    ],
+    "historicalPeriod": "19th_century",
+    "sourceMuseum": "The Metropolitan Museum of Art",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/334224",
+    "isSponsored": false,
+    "creditLine": "Rogers Fund, 1961",
+    "license": "CC0",
+    "isPublicDomain": true,
+    "sourceObjectId": "334224",
+    "sourceArtistId": "163344",
+    "metadataSource": "Met Open Access CSV + Object API"
+  }
+]

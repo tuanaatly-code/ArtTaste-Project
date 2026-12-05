@@ -4,6 +4,9 @@
 **Final Project Report**  
 **December 2026**
 
+A Flutter, Firebase and FastAPI project for personalised museum-art discovery.  
+Computer Engineering Undergraduate Final Project
+
 ---
 
 ## 1. Abstract

@@ -14,8 +14,6 @@ This repository is the final course-delivery version of the project. It is an ac
 - Android package: `com.arttaste.arttaste`
 - Final APK: `app/build/app/outputs/flutter-apk/app-debug.apk`
 - Final report: [ARTTASTE_FINAL_PROJECT_REPORT.md](docs/ARTTASTE_FINAL_PROJECT_REPORT.md)
-- PDF report: [ARTTASTE_FINAL_PROJECT_REPORT.pdf](docs/ARTTASTE_FINAL_PROJECT_REPORT.pdf)
-- Word report: [ARTTASTE_FINAL_PROJECT_REPORT.docx](docs/ARTTASTE_FINAL_PROJECT_REPORT.docx)
 - Release checklist: [FINAL_RELEASE_CHECKLIST.md](docs/FINAL_RELEASE_CHECKLIST.md)
 
 ## Features
@@ -121,7 +119,6 @@ AIC images require both the normal User-Agent and `AIC-User-Agent`; the app appl
 ## Documentation
 
 - [Final project report (Markdown)](docs/ARTTASTE_FINAL_PROJECT_REPORT.md)
-- [Final project report (PDF)](docs/ARTTASTE_FINAL_PROJECT_REPORT.pdf)
 - [Final release checklist](docs/FINAL_RELEASE_CHECKLIST.md)
 - [Production readiness master report](docs/PRODUCTION_READINESS_MASTER_REPORT.md)
 - [Final catalog and theme report](docs/PHASE_15_FINAL_CATALOG_AND_THEME_REPORT.md)
